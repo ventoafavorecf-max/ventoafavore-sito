@@ -1,0 +1,260 @@
+/* Bottega Lucida - sito DEMO. Carbone, crema, rosso barbiere, blu. Titoli a manifesto. */
+:root{
+  --carbone:#141211; --carbone2:#1f1b19; --crema:#eee4cf; --crema2:#e2d6bb; --rosso:#b3242b; --rosso2:#8f1b21; --blu:#213b66;
+  --testo:#241f1b; --muto:#6c6256;
+  --manifesto:Impact,"Haettenschweiler","Franklin Gothic Condensed","Arial Narrow Bold","Arial Narrow",sans-serif;
+  --corpo:"Gill Sans","Trebuchet MS","Helvetica Neue",Arial,sans-serif;
+  --serif:Georgia,"Times New Roman",serif;
+  --mono:"Courier New",Courier,ui-monospace,monospace;
+  --larg:1160px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--corpo);font-size:17px;line-height:1.55;color:var(--testo);background:var(--carbone);padding-bottom:58px}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+ul,ol{list-style:none}
+em{font-style:normal}
+:focus-visible{outline:3px solid var(--rosso);outline-offset:3px}
+.salta{position:absolute;left:-999px}
+.salta:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:99}
+[hidden]{display:none!important}
+
+/* palo da barbiere */
+.palo{height:14px;background:repeating-linear-gradient(-45deg,var(--rosso) 0 14px,var(--crema) 14px 28px,var(--blu) 28px 42px,var(--crema) 42px 56px)}
+
+/* testa */
+.testa{position:sticky;top:0;z-index:50;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:8px 14px;background:var(--carbone);border-bottom:3px solid var(--rosso)}
+.marchio{text-decoration:none;color:var(--crema)}
+.marchio b{font:400 1.25rem/.9 var(--manifesto);text-transform:uppercase;letter-spacing:.04em;display:block}
+.rapida{display:none}
+.testa .bt-p{padding:10px 14px;font-size:.78rem}
+.menu summary{list-style:none;cursor:pointer;color:var(--crema);font:400 .8rem/1 var(--manifesto);text-transform:uppercase;letter-spacing:.1em;border:2px solid var(--crema);padding:9px 12px}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:none!important}
+.menu summary{padding-right:12px}
+.menu[open] summary{background:var(--crema);color:var(--carbone)}
+.menu ol{position:fixed;inset:57px 0 0 0;background:var(--carbone);padding:14px 18px 90px;overflow:auto}
+.menu li{border-bottom:1px solid #3a332e}
+.menu a{display:flex;gap:16px;align-items:baseline;text-decoration:none;padding:13px 0;color:var(--crema);font:400 1.7rem/1.1 var(--manifesto);text-transform:uppercase;letter-spacing:.03em}
+.menu a[aria-current=page]{color:var(--rosso)}
+.menu i{font:normal .8rem/1 var(--mono);color:var(--rosso)}
+
+/* bottoni */
+.bt{display:inline-block;font:400 1rem/1 var(--manifesto);text-transform:uppercase;letter-spacing:.1em;text-decoration:none;padding:16px 24px;border:2px solid transparent;cursor:pointer;transition:transform .12s,background .15s,color .15s}
+.bt:active{transform:translateY(2px)}
+.bt-rosso{background:var(--rosso);color:#fff;border-color:var(--rosso)}
+.bt-rosso:hover{background:var(--crema);color:var(--rosso);border-color:var(--crema)}
+.bt-bordo{background:transparent;color:var(--crema);border-color:var(--crema)}
+.bt-bordo:hover{background:var(--crema);color:var(--carbone)}
+.bt-linea{background:transparent;color:var(--testo);border-color:var(--testo)}
+.bt-linea:hover{background:var(--testo);color:var(--crema)}
+.bt-largo{width:100%;text-align:center}
+.sez-carbone .bt-linea{color:var(--crema);border-color:var(--crema)}
+
+/* barra bassa su telefono */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:45;display:grid;grid-template-columns:2fr 1fr 1fr;background:var(--carbone);border-top:3px solid var(--rosso)}
+.barra a{display:block;text-align:center;padding:15px 6px;text-decoration:none;color:var(--crema);font:400 1rem/1 var(--manifesto);text-transform:uppercase;letter-spacing:.1em;border-right:1px solid #3a332e}
+.barra a:first-child{background:var(--rosso);color:#fff}
+
+/* recensioni */
+.dicono{background:var(--blu);color:var(--crema);display:flex;align-items:center;overflow:hidden}
+.dicono-voto{flex:0 0 auto;padding:9px 14px;display:flex;align-items:baseline;gap:8px;background:var(--carbone);box-shadow:3px 0 0 var(--rosso);white-space:nowrap}
+.dicono-voto b{font:400 1.9rem/1 var(--manifesto);color:var(--crema)}
+.dicono-voto span{font:.7rem/1.1 var(--mono);text-transform:uppercase;letter-spacing:.05em;color:#c9bda3;max-width:110px;white-space:normal}
+.nastro{overflow:hidden;flex:1}
+.nastro-in{display:flex;gap:44px;width:max-content;animation:nastro 46s linear infinite;padding:10px 0}
+.nastro q{font:600 .95rem/1.2 var(--corpo);white-space:nowrap}
+.nastro q::before,.nastro q::after{content:""}
+@keyframes nastro{to{transform:translateX(-50%)}}
+
+/* eroe */
+.eroe{position:relative;display:grid;background:var(--carbone);color:var(--crema)}
+.eroe-foto{aspect-ratio:3/4;max-height:76vh;overflow:hidden}
+.eroe-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.eroe-testo{padding:26px 18px 34px;max-width:var(--larg)}
+.eroe h1{font:400 clamp(3.4rem,17vw,8rem)/.88 var(--manifesto);text-transform:uppercase;letter-spacing:.01em;margin:6px 0 16px}
+.eroe h1 em{color:var(--rosso)}
+.eroe-sotto{max-width:30em;font-size:1.08rem;margin-bottom:22px;color:#e6dcc7}
+.eroe-bt{display:flex;flex-wrap:wrap;gap:10px}
+.etic{font:700 .74rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.16em;color:var(--rosso);margin-bottom:10px}
+.etic-chiara{color:#e7746d}
+
+/* numeri */
+.numeri{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--crema)}
+.numeri div{padding:20px 10px;border-right:2px solid var(--crema);text-align:center;color:var(--crema)}
+.numeri div:last-child{border:0}
+.numeri b{display:block;font:400 clamp(2.4rem,10vw,4.8rem)/1 var(--manifesto);letter-spacing:.02em}
+.numeri span{font:.66rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#c9bda3}
+
+/* sezioni */
+.sez{padding:48px 0}
+.sez-crema{background:var(--crema)}
+.sez-carbone{background:var(--carbone);color:var(--crema)}
+.col{max-width:var(--larg);margin:0 auto;padding:0 18px}
+.col-stretta{max-width:680px}
+.col-2{display:grid;gap:30px}
+h2{font:400 clamp(2.1rem,8vw,3.8rem)/.98 var(--manifesto);text-transform:uppercase;letter-spacing:.01em;margin-bottom:22px}
+h3{font:400 1.9rem/1 var(--manifesto);text-transform:uppercase}
+.lead{font:400 1.4rem/1.35 var(--serif)}
+.testo p{margin-bottom:14px}
+.margine{font:.76rem/1.4 var(--mono);color:var(--muto);padding-top:8px;border-top:3px solid var(--rosso);margin:18px 0}
+.sez-carbone .margine{color:#b3a78f}
+.vai{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+
+/* lastra: testata delle pagine interne */
+.lastra{position:relative;min-height:62vh;display:flex;align-items:flex-end;background:var(--carbone);color:var(--crema);overflow:hidden}
+.lastra-foto{position:absolute;inset:0}
+.lastra-foto img{width:100%;height:100%;object-fit:cover}
+.lastra::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,18,17,.35) 0%,rgba(20,18,17,.2) 30%,rgba(20,18,17,.92) 100%)}
+.lastra-testo{position:relative;z-index:2;padding:80px 18px 28px;width:100%;max-width:var(--larg);margin:0 auto}
+.briciole{font:.7rem/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#d8ccb4;margin-bottom:6px}
+.lastra-n{margin-top:16px;font:400 clamp(4.5rem,24vw,9rem)/.85 var(--manifesto);color:transparent;-webkit-text-stroke:2px var(--crema);opacity:.85}
+.lastra h1{font:400 clamp(2.6rem,11vw,5.6rem)/.92 var(--manifesto);text-transform:uppercase;letter-spacing:.01em;margin:6px 0 10px;text-wrap:balance}
+.lastra-riga{max-width:34em;font-size:1.05rem;color:#eadfc9}
+.lastra-dati{display:flex;gap:10px;margin-top:18px}
+.lastra-dati span{background:var(--crema);color:var(--carbone);padding:10px 16px;font:400 1.8rem/1 var(--manifesto);letter-spacing:.02em}
+.lastra-dati small{display:block;font:700 .62rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--rosso2);margin-bottom:3px}
+
+/* passi, listini */
+.passi li{display:grid;grid-template-columns:50px 1fr;gap:12px;padding:16px 0;border-top:3px solid var(--carbone)}
+.passi i{font:normal 2.4rem/1 var(--manifesto);color:var(--rosso)}
+.passi b{font:400 1.45rem/1.1 var(--manifesto);text-transform:uppercase}
+.passi p{color:var(--muto);margin-top:2px}
+.listino-extra li{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px dashed #6a5f55;font-size:1.05rem}
+.listino-extra b{font:400 1.4rem/1 var(--manifesto);color:#f0b9a4;white-space:nowrap}
+details{border-bottom:2px solid var(--carbone)}
+details summary{cursor:pointer;list-style:none;padding:16px 36px 16px 0;font:400 1.4rem/1.15 var(--manifesto);text-transform:uppercase;position:relative}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:2px;top:12px;font:400 1.9rem/1 var(--manifesto);color:var(--rosso)}
+details[open] summary::after{content:"\2212"}
+details p{padding:0 0 16px;color:var(--muto)}
+
+/* listino hub */
+.listino li{margin-bottom:14px}
+.listino a{position:relative;display:grid;grid-template-columns:54px 1fr auto;gap:14px;align-items:center;text-decoration:none;color:var(--crema);padding:26px 16px;min-height:130px;background:linear-gradient(90deg,rgba(20,18,17,.78),rgba(20,18,17,.08)),var(--foto) center/cover;border:2px solid var(--carbone);transition:transform .2s}
+.listino a:hover{transform:translateX(6px)}
+.r-n{font:400 2.4rem/1 var(--manifesto);color:var(--rosso);-webkit-text-stroke:0}
+.r-testo{text-shadow:0 1px 8px rgba(0,0,0,.7)}
+.r-testo b{font:400 1.7rem/1 var(--manifesto);text-transform:uppercase;display:block}
+.r-testo small{display:block;margin-top:6px;color:#e2d7bd;font-size:.92rem}
+.r-dati{text-align:right}
+.r-dati b{font:400 2rem/1 var(--manifesto);display:block}
+.r-dati small{font:.7rem/1.2 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#d8ccb4}
+
+/* prodotti, barbieri, galleria */
+.prodotti{display:grid;gap:26px}
+.prodotti li{background:#fff8e6;border:2px solid var(--carbone)}
+.prodotti figure img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.prodotti div{padding:16px 18px 20px}
+.prodotti b{font:400 1.6rem/1 var(--manifesto);text-transform:uppercase;display:block;margin-bottom:6px}
+.prezzo{display:inline-block;margin-top:10px;background:var(--rosso);color:#fff;font:400 1.4rem/1 var(--manifesto);padding:7px 12px}
+.barbieri{display:grid;gap:0;margin-top:6px}
+.barbieri li{padding:20px 0;border-top:2px solid #4a423b}
+.barbieri b{font:400 2rem/1 var(--manifesto);text-transform:uppercase;color:var(--crema);display:inline-block;margin-right:12px}
+.barbieri em{color:#e7746d;font:700 .7rem/1 var(--mono);text-transform:uppercase;letter-spacing:.14em}
+.barbieri p{color:#d8ccb4;margin-top:4px}
+.galleria{display:grid;gap:12px}
+.galleria img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 40%;border:2px solid var(--carbone)}
+
+/* sceglitore */
+.sceglitore{display:grid;gap:16px;margin:6px 0 24px}
+.sel{display:grid;gap:7px}
+.sel span{font:700 .76rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.1em}
+.sel i{font:normal 1.2rem/1 var(--manifesto);color:var(--rosso);margin-right:6px}
+select,input[type=text]{font:400 1rem var(--corpo);padding:14px 12px;border:2px solid var(--carbone);background:#fff8e6;color:var(--testo);border-radius:0;width:100%}
+.esito{background:var(--carbone);color:var(--crema);padding:22px 18px;display:grid;gap:18px;border-top:6px solid var(--rosso)}
+.esito p{color:#e2d7bd}
+.esito-dati{display:flex;gap:28px;flex-wrap:wrap}
+.esito-dati dt{font:.66rem/1 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:#b3a78f;margin-bottom:4px}
+.esito-dati dd{font:400 2.2rem/1 var(--manifesto);color:#f0b9a4}
+.esito-lista li{padding:7px 0 7px 24px;border-bottom:1px dashed #5d544b;position:relative}
+.esito-lista li::before{content:"";position:absolute;left:2px;top:.85em;width:11px;height:5px;border-left:3px solid var(--rosso);border-bottom:3px solid var(--rosso);transform:rotate(-45deg)}
+.esito .bt{justify-self:start}
+
+/* prenotazione */
+.prenota{display:grid;gap:22px}
+.prenota h2{color:var(--crema)}
+fieldset{border:0}
+.gr{display:grid;gap:8px;font:700 .74rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:var(--crema)}
+.gr legend{padding:0;margin-bottom:8px}
+.gr input,.gr select{font-family:var(--corpo);text-transform:none;letter-spacing:0;font-weight:400}
+.giorni,.ore{display:flex;flex-wrap:wrap;gap:8px}
+.giorno,.ora{border:2px solid var(--crema);background:transparent;padding:10px 13px;font:400 1.05rem/1.1 var(--manifesto);letter-spacing:.06em;cursor:pointer;color:var(--crema);text-align:center;text-transform:uppercase}
+.giorno small{display:block;font:.62rem/1.2 var(--mono);letter-spacing:.1em}
+.giorno[aria-checked=true],.ora[aria-checked=true]{background:var(--rosso);border-color:var(--rosso);color:#fff}
+.ora[disabled]{opacity:.38;text-decoration:line-through;cursor:not-allowed}
+.nota{font:.76rem/1.4 var(--mono);color:#b3a78f;text-transform:none;letter-spacing:0}
+.biglietto{position:relative;background:var(--crema);color:var(--carbone);padding:0 0 22px;border:3px solid var(--rosso);animation:strappo .7s ease-out}
+@keyframes strappo{from{transform:translateY(-14px) rotate(-1.5deg);opacity:0}to{transform:none;opacity:1}}
+.big-testa{display:flex;justify-content:space-between;background:var(--rosso);color:#fff;padding:12px 16px;font:400 1.3rem/1 var(--manifesto);text-transform:uppercase;letter-spacing:.06em}
+.big-nome{font:400 2rem/1.05 var(--manifesto);text-transform:uppercase;padding:18px 18px 8px}
+.biglietto dl{padding:0 18px}
+.biglietto dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed #8d8272}
+.biglietto dt{font:.7rem/1.6 var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--muto)}
+.biglietto dd{font-weight:700;text-align:right}
+.strappo{margin:16px 0 14px;border-top:3px dashed var(--rosso);padding:12px 18px 0;font:700 .72rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.16em;color:var(--rosso)}
+.biglietto .bt{margin:0 18px}
+
+/* contatti */
+address{font-style:normal;line-height:1.85;font-size:1.12rem;margin-top:6px}
+address a{text-decoration-color:var(--rosso);text-underline-offset:3px}
+.orari div{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:14px 0;border-bottom:1px dashed #6a5f55}
+.orari dt{font:.76rem/1.6 var(--mono);text-transform:uppercase;letter-spacing:.1em;color:#c9bda3}
+.orari dd{font:400 1.3rem/1.1 var(--manifesto);text-transform:uppercase;letter-spacing:.03em}
+.elenco-pagine a{display:grid;grid-template-columns:50px 1fr;gap:2px 14px;padding:16px 0;border-top:3px solid var(--carbone);text-decoration:none}
+.elenco-pagine i{grid-row:span 2;font:normal 2rem/1 var(--manifesto);color:var(--rosso)}
+.elenco-pagine span{font:400 1.7rem/1 var(--manifesto);text-transform:uppercase}
+.elenco-pagine small{color:var(--muto)}
+
+/* piede */
+.piede{background:var(--carbone);color:#d3c7ae;padding:0 0 26px;font-size:.92rem}
+.piede-in{max-width:var(--larg);margin:22px auto 14px;padding:0 18px;display:grid;gap:10px}
+.marchio-p{font:400 1.7rem/1 var(--manifesto);text-transform:uppercase;color:var(--crema);letter-spacing:.04em}
+.demo{max-width:var(--larg);margin:0 auto 10px;padding:10px 14px;border-top:4px solid var(--rosso);background:#2a2420;color:#f3ead4;font-weight:700}
+.crediti{max-width:var(--larg);margin:0 auto;padding:0 18px;font:.7rem/1.6 var(--mono);color:#a69a82}
+
+/* rivela */
+.rivela{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.rivela.vista{opacity:1;transform:none}
+
+@media (min-width:860px){
+  body{font-size:18px;padding-bottom:0}
+  .barra{display:none}
+  .testa{grid-template-columns:auto 1fr auto auto;padding:10px 36px;gap:22px}
+  .marchio b{font-size:1.6rem}
+  .rapida{display:flex;justify-content:center;gap:26px}
+  .rapida a{font:400 1rem/1 var(--manifesto);text-transform:uppercase;letter-spacing:.1em;text-decoration:none;color:var(--crema);padding:6px 0;border-bottom:3px solid transparent}
+  .rapida a:hover,.rapida a[aria-current=page]{border-bottom-color:var(--rosso)}
+  .menu ol{inset:62px 0 0 0;padding:28px 36px 40px;columns:2;column-gap:60px}
+  .menu li{break-inside:avoid}
+  .dicono-voto span{max-width:none}
+  .eroe{grid-template-columns:1fr 1fr;min-height:78vh}
+  .eroe-foto{aspect-ratio:auto;max-height:none;order:2}
+  .eroe-testo{padding:60px 48px 50px 36px;align-self:center;justify-self:end;max-width:680px}
+  .sez{padding:84px 0}
+  .col{padding:0 36px}
+  .col-2{grid-template-columns:1fr 1fr;gap:64px}
+  .lastra{min-height:72vh}
+  .lastra-testo{padding:120px 36px 44px}
+  .sceglitore{grid-template-columns:repeat(3,1fr);gap:22px}
+  .esito{grid-template-columns:1.1fr .7fr 1fr;align-items:start;padding:30px 28px;gap:30px}
+  .esito .bt{grid-column:1/-1}
+  .listino a{padding:34px 28px;grid-template-columns:80px 1fr auto}
+  .prodotti{grid-template-columns:repeat(3,1fr)}
+  .barbieri{grid-template-columns:repeat(3,1fr);gap:0 30px}
+  .galleria{grid-template-columns:2fr 1fr;grid-template-rows:auto auto}
+  .galleria figure:first-child{grid-row:span 2}
+  .galleria figure:first-child img{height:100%;aspect-ratio:auto}
+  .elenco-pagine{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rivela{opacity:1;transform:none}}
+
+/* tratto distintivo: il tabellone dei numeri in coda */
+.coda{display:grid;grid-template-columns:repeat(3,1fr);background:#0b0a09;color:#ffb347;border-bottom:3px solid var(--rosso)}
+.coda>div{padding:14px 10px;text-align:center;border-right:2px solid #2a2420}
+.coda>div:last-child{border:0}
+.coda small{display:block;font:700 .62rem/1.3 var(--mono);text-transform:uppercase;letter-spacing:.14em;color:#9b8f78;margin-bottom:6px}
+.coda b{display:block;font:400 clamp(2rem,9vw,3.6rem)/1 var(--mono);letter-spacing:.06em;text-shadow:0 0 14px rgba(255,150,40,.55);font-variant-numeric:tabular-nums}
+.coda b.cambia{animation:cambia .5s}
+@keyframes cambia{0%{opacity:.1}100%{opacity:1}}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Componi la tua pizza · Forno Tre Ulivi (sito demo)</title>
+<meta name="description" content="Sito demo di una pizzeria inventata di Lecce.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pg-componi">
+<header class="testa">
+  <a class="marchio" href="index.html">Forno <em>Tre</em> Ulivi</a>
+  <nav class="nav" aria-label="Pagine del sito"><a href="menu.html">Menu</a><a href="componi.html" aria-current=page>Componi la tua pizza</a><a href="storia.html">Il forno</a><a href="dove.html">Dove e orari</a></nav>
+  <a class="btn btn-pieno btn-piccolo" href="prenota.html">Prenota</a>
+</header>
+<div class="fuoco" role="status"><span class="brace" aria-hidden="true"></span><span>Forno acceso</span><b><span id="f-temp">438</span> &deg;C</b><span class="fuoco-tra">prossima infornata tra <b id="f-tempo">03:12</b></span></div>
+<section class="testata testata-bassa" style="--foto:url(img/forno.jpg)">
+  <div class="testata-in"><p class="occhiello occhiello-chiaro">Componi la tua pizza</p><h1>Parti dalla base, aggiungi quello che ti piace.</h1></div>
+</section>
+<section class="blocco blocco-chiaro">
+  <div class="colonna builder">
+    <div class="tela-wrap">
+      <div class="tela" id="tela" aria-label="La tua pizza">
+        <img class="tela-base" src="img/base-v4.png" alt="Pizza napoletana con il solo sugo di pomodoro, pronta per essere condita" width="1000" height="982">
+      </div>
+    </div>
+    <div class="builder-pannello">
+      <p class="occhiello">1 &middot; Scegli gli ingredienti</p>
+      <div class="ingredienti" id="ingredienti"></div>
+      <p class="builder-tot" aria-live="polite">
+        <span id="b-nome">Base rossa</span>
+        <b id="b-prezzo"><span class="nb">6,00 &euro;</span></b>
+      </p>
+      <p class="nota" id="b-elenco">Tocca un ingrediente per aggiungerlo, toccalo di nuovo per toglierlo.</p>
+      <div class="builder-azioni">
+        <button class="btn btn-pieno" id="b-ordina" type="button">Ordina questa pizza</button>
+        <button class="btn btn-linea" id="b-svuota" type="button">Ricomincia</button>
+      </div>
+      <div class="builder-ok" id="b-ok" hidden aria-live="polite">
+        <p class="ric-titolo">Pizza in arrivo</p>
+        <p id="b-ok-t"></p>
+        <p class="nota">Ordine simulato: non viene inviato niente. In pizzeria il forno la cuoce in meno di due minuti.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="piede-in">
+    <div>
+      <p class="marchio marchio-piede">Forno <em>Tre</em> Ulivi</p>
+      <p>Via dei Tre Ulivi 12, 73100 Lecce<br>Tel. 000 000 0000 &middot; info@forno-tre-ulivi.example</p>
+    </div>
+    <div>
+      <p class="mini">Martedì-domenica: pranzo 12:30-14:30 &middot; cena 19:00-23:00<br>Lunedì chiuso.</p>
+    </div>
+  </div>
+  <p class="demo">SITO DEMO. La pizzeria, i nomi, le recensioni, i prezzi e i numeri sono inventati. Nessun dato inserito nei moduli viene inviato o salvato.</p>
+  <p class="crediti">Foto Unsplash (licenza Unsplash): forno <a href="https://unsplash.com/photos/vHRFraV4U00">@fabrizio_photopf</a>, pizza <a href="https://unsplash.com/photos/40OJLYVWeeM">@nik_owens</a>, ulivi <a href="https://unsplash.com/photos/CWwYdFYKIw0">@mathildero</a>; costruttore, tutto ritagliato da pizze vere: base senza guarnizioni <a href="https://unsplash.com/photos/cC0_UO1Obg4">@aurel__lens</a>, burrata e rucola <a href="https://unsplash.com/photos/60nzTP7_hMQ">@shouravsheikh</a>, fior di latte e basilico <a href="https://unsplash.com/photos/T0q4_yyQ4Hg">@shouravsheikh</a>, olive e funghi <a href="https://unsplash.com/photos/a66sGfOnnqQ">@shouravsheikh</a>, salame <a href="https://unsplash.com/photos/xIqVfW8XUt4">@slashiophotography</a>, pomodori <a href="https://unsplash.com/photos/sgmS2e95QO0">@mockupgraphics</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

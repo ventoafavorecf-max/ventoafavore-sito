@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Componi il tuo gelato · Gelateria Fior di Luna (sito demo)</title>
+<meta name="description" content="Sito demo di una gelateria inventata di Verona.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header class="testa">
+  <a class="marchio" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 21 10.5 10.5 0 0 1 21 3.5z" fill="#f8e07a" stroke="#16423c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="1.4" fill="#e8647c"/></svg>Fior di <em>Luna</em></a>
+  <nav class="nav" aria-label="Pagine del sito"><a href="gusti.html">I gusti</a><a href="componi.html" aria-current=page>Componi il tuo gelato</a><a href="menu.html">Coni e coppette</a><a href="storia.html">La gelateria</a><a href="dove.html">Dove e orari</a></nav>
+  <a class="btn btn-pieno btn-piccolo" href="prenota.html">Prenota</a>
+</header>
+<div class="nastro" aria-hidden="true"><div class="nastro-in"><span>Pistacchio</span><i>&bull;</i><span>Cioccolato fondente</span><i>&bull;</i><span>Fragola</span><i>&bull;</i><span>Nocciola e caramello</span><i>&bull;</i><span>Limone</span><i>&bull;</i><span>Fior di fragola</span><i>&bull;</i><span>Panna montata</span><i>&bull;</i><span>Granella di nocciole</span><i>&bull;</i><span>Cialda croccante</span><i>&bull;</i><span>Pistacchio</span><i>&bull;</i><span>Cioccolato fondente</span><i>&bull;</i><span>Fragola</span><i>&bull;</i><span>Nocciola e caramello</span><i>&bull;</i><span>Limone</span><i>&bull;</i><span>Fior di fragola</span><i>&bull;</i><span>Panna montata</span><i>&bull;</i><span>Granella di nocciole</span><i>&bull;</i><span>Cialda croccante</span><i>&bull;</i></div></div>
+<section class="blocco" style="padding-top:26px">
+  <div class="colonna">
+    <p class="occhiello">Il costruttore</p>
+    <h1 style="font-size:clamp(2rem,6vw,3.4rem);margin-bottom:6px">Componi il tuo gelato</h1>
+    <p class="muto" style="margin-bottom:20px">Cono o coppetta, fino a tre gusti, poi le guarnizioni. Le palline sono foto vere.</p>
+    <div class="cost">
+      <div class="tela-wrap"><div class="tela" id="tela" aria-label="Il tuo gelato"></div></div>
+      <div>
+        <p class="passo">1 &middot; Cono o coppetta</p>
+        <div class="segm" role="group" aria-label="Contenitore"><button type="button" data-c="cono" aria-pressed="true">Cono</button><button type="button" data-c="coppetta" aria-pressed="false">Coppetta</button></div>
+        <p class="passo">2 &middot; I gusti (fino a tre)</p>
+        <div class="lista-gusti" id="lista-gusti"></div>
+        <p class="passo">3 &middot; Le guarnizioni</p>
+        <div class="lista-top" id="lista-top"></div>
+        <p class="avviso" id="avviso" role="status"></p>
+        <div class="cost-tot"><span id="b-nome">Cono vuoto: scegli i gusti</span><b id="b-prezzo"><span class="nb">0,00 €</span></b></div>
+        <p id="b-elenco"></p>
+        <div class="azioni">
+          <button class="btn btn-pieno" id="b-ordina" type="button">Ordina</button>
+          <button class="btn" id="b-svuota" type="button">Ricomincia</button>
+        </div>
+        <div class="ok-ordine" id="b-ok" hidden>
+          <h3>Ordine ricevuto (prova)</h3>
+          <p id="b-ok-t"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="piede-in">
+    <div>
+      <a class="marchio" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 21 10.5 10.5 0 0 1 21 3.5z" fill="#f8e07a" stroke="#16423c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="1.4" fill="#e8647c"/></svg>Fior di <em>Luna</em></a>
+      <p style="margin-top:10px">Via della Luna 7, 37121 Verona<br>Tel. 000 000 0000 &middot; ciao@fior-di-luna.example</p>
+    </div>
+    <div>
+      <p>Tutti i giorni dalle 12:00 alle 23:00<br>Venerdì e sabato fino alle 24:00.</p>
+    </div>
+  </div>
+  <p class="demo">SITO DEMO. La gelateria, i nomi, le recensioni, i prezzi e i numeri sono inventati. Nessun dato inserito nei moduli viene inviato o salvato.</p>
+  <p class="crediti">Foto Unsplash (licenza Unsplash). Pagine: mano con cono <a href="https://unsplash.com/photos/k9YuEwhnxpA">@sheri_silver</a>, vetrina dei gusti <a href="https://unsplash.com/photos/Ix5gapaze_E">@haberdoedas</a> e <a href="https://unsplash.com/photos/eUEAqCG0ULg">@haberdoedas</a>, insegna <a href="https://unsplash.com/photos/tvrMPtnb7rY">@spencerdavis</a>, cono con scaglie <a href="https://unsplash.com/photos/PfIzX6BwnZs">@carlos95lugo</a>, cono nel bicchiere <a href="https://unsplash.com/photos/_Gmyge1Sais">@carlos95lugo</a>. Costruttore, tutto ritagliato da foto vere: cono vuoto <a href="https://unsplash.com/photos/Rz5o0osnN6Q">@picoftasty</a>; cioccolato <a href="https://unsplash.com/photos/tVs-nga-tpo">@ikredenets</a>; nocciola e caramello <a href="https://unsplash.com/photos/wdPRm0jNMIo">@naturearchitecturephotos</a>; fragola <a href="https://unsplash.com/photos/Z54FRHZugQg">@henrykhroch</a>; fior di fragola <a href="https://unsplash.com/photos/juR5EIjKu5k">@tommaomaoer</a>; pistacchio e coppetta <a href="https://unsplash.com/photos/Q6uTgpjlE7A">@ninjason</a>; limone <a href="https://unsplash.com/photos/a7B4MtrNycM">@carlos95lugo</a>; panna <a href="https://unsplash.com/photos/Ut7cgXN13Wc">@spexypants</a>; cialda <a href="https://unsplash.com/photos/DQawRQcu-88">@rens23</a>; sciroppo <a href="https://unsplash.com/photos/IjQ5YKHFyMw">@tamanna_rumee</a>; granella <a href="https://unsplash.com/photos/NwmqEnnQNw4">@fermtz05</a> e <a href="https://unsplash.com/photos/LL8U00E5UgA">@fermtz05</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

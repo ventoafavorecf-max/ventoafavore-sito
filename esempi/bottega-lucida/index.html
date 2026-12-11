@@ -1,0 +1,97 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Barberia a Bologna &middot; Bottega Lucida (demo)</title><meta name="description" content="Sito demo inventato di una barberia di Bologna."><link rel="stylesheet" href="style.css"></head><body class="home"><a class="salta" href="#main">Vai al contenuto</a><header class="testa"><a class="marchio" href="index.html"><b>Bottega<br>Lucida</b></a><nav class="rapida" aria-label="Menu rapido"><a href="servizi.html">Listino</a><a href="la-bottega.html">La bottega</a><a href="prodotti.html">Prodotti</a><a href="domande.html">Domande</a><a href="contatti.html">Dove</a></nav><a class="bt bt-rosso bt-p" href="prenota.html">Prenota</a><details class="menu"><summary><span>Menu</span></summary><ol><li><a href="index.html" aria-current="page"><i>01</i>Home</a></li><li><a href="servizi.html"><i>02</i>Il listino</a></li><li><a href="taglio.html"><i>03</i>Taglio</a></li><li><a href="barba.html"><i>04</i>Barba</a></li><li><a href="rasatura.html"><i>05</i>Rasatura con asciugamano caldo</a></li><li><a href="pacchetti.html"><i>06</i>Taglio e barba</a></li><li><a href="prodotti.html"><i>07</i>Prodotti</a></li><li><a href="la-bottega.html"><i>08</i>La bottega</a></li><li><a href="domande.html"><i>09</i>Domande</a></li><li><a href="prenota.html"><i>10</i>Prenota</a></li><li><a href="contatti.html"><i>11</i>Dove e quando</a></li></ol></details></header><main id="main"><section class="dicono" aria-label="Recensioni">
+  <p class="dicono-voto"><b>4,8</b> <span>su 5 &middot; 142 <i>(demo)</i></span></p>
+  <div class="nastro"><div class="nastro-in">
+    <q>Il miglior taglio che ho avuto in citt&agrave;. &mdash; Davide</q>
+    <q>Puntuali, puliti, niente chiacchiere inutili. &mdash; Luca</q>
+    <q>La rasatura con l&rsquo;asciugamano caldo vale il viaggio. &mdash; Paolo</q>
+    <q>Ho portato mio figlio: contentissimo, e io pure. &mdash; Marco</q>
+    <q>Il miglior taglio che ho avuto in citt&agrave;. &mdash; Davide</q>
+    <q>Puntuali, puliti, niente chiacchiere inutili. &mdash; Luca</q>
+    <q>La rasatura con l&rsquo;asciugamano caldo vale il viaggio. &mdash; Paolo</q>
+    <q>Ho portato mio figlio: contentissimo, e io pure. &mdash; Marco</q>
+  </div></div>
+</section>
+<section class="eroe">
+  <figure class="eroe-foto"><img src="img/hero.jpg" alt="Una poltrona da barbiere in pelle trapuntata davanti a scaffali scuri" width="1100" height="1650" fetchpriority="high"></figure>
+  <div class="eroe-testo">
+    <p class="etic etic-chiara">Barberia &middot; Bologna</p>
+    <h1>Taglio<br>netto.<br><em>Barba<br>a regola.</em></h1>
+    <p class="eroe-sotto">Una bottega con quattro poltrone, forbici affilate e un orario scritto sul muro. Si prenota in un minuto.</p>
+    <p class="eroe-bt"><a class="bt bt-rosso" href="#prenota">Prenota il posto</a><a class="bt bt-bordo" href="servizi.html">Vedi il listino</a></p>
+  </div>
+</section>
+<div class="palo" aria-hidden="true"></div>
+<section class="coda" aria-label="Tabellone della coda (esempio)" role="status">
+  <div><small>Servendo ora</small><b id="q-ora">N&deg; 0041</b></div>
+  <div><small>In attesa</small><b id="q-att">3</b></div>
+  <div><small>Attesa stimata</small><b id="q-min">25&prime;</b></div>
+</section>
+<section class="sez sez-carbone numeri-sez"><div class="col"><div class="numeri">
+  <div><b data-n="1957">1957</b><span>anno di apertura (inventato)</span></div>
+  <div><b data-n="4">4</b><span>poltrone</span></div>
+  <div><b data-n="30">30</b><span>minuti, un taglio</span></div>
+</div></div></section>
+<section class="sez sez-crema" id="consiglio">
+  <div class="col">
+    <p class="etic">Prima di sederti</p>
+    <h2>Tre domande, e ti diciamo cosa ti serve.</h2>
+    <div class="sceglitore" id="sceglitore">
+      <label class="sel"><span><i>1</i> Cosa vuoi sistemare?</span>
+        <select id="s-cosa"><option value="capelli">I capelli</option><option value="barba">La barba</option><option value="tutto">Capelli e barba</option><option value="rasatura">Voglio una rasatura vera</option></select></label>
+      <label class="sel"><span><i>2</i> Come sono ora?</span>
+        <select id="s-lung"><option value="corti">Corti</option><option value="medi">Medi</option><option value="lunghi">Lunghi o folti</option></select></label>
+      <label class="sel"><span><i>3</i> Quando ti serve?</span>
+        <select id="s-quando"><option value="oggi">Oggi stesso</option><option value="sett">Questa settimana</option><option value="evento">Per un evento</option></select></label>
+    </div>
+    <div class="esito" id="esito" aria-live="polite">
+      <div><h3 id="e-nome"></h3><p id="e-testo"></p></div>
+      <dl class="esito-dati"><div><dt>Costo</dt><dd id="e-prezzo"></dd></div><div><dt>Durata</dt><dd id="e-durata"></dd></div></dl>
+      <ul class="esito-lista" id="e-lista"></ul>
+      <a class="bt bt-rosso" href="#prenota" id="e-vai">Prenota questo</a>
+    </div>
+  </div>
+</section>
+<section class="sez sez-carbone" id="prenota-sez"><div class="col col-stretta"><form class="prenota" id="prenota" autocomplete="off">
+  <p class="etic">Prenota</p>
+  <h2>Il tuo posto in poltrona.</h2>
+  <fieldset class="gr"><legend>Cosa ti serve</legend>
+    <select id="servizio" aria-label="Servizio">
+      <option value="18|30|Taglio">Taglio &mdash; 18 &euro;, 30 min</option>
+      <option value="12|20|Barba">Barba &mdash; 12 &euro;, 20 min</option>
+      <option value="26|45|Taglio e barba">Taglio e barba &mdash; 26 &euro;, 45 min</option>
+      <option value="18|30|Rasatura con asciugamano caldo">Rasatura classica &mdash; 18 &euro;, 30 min</option>
+      <option value="12|30|Taglio bambino">Taglio bambino &mdash; 12 &euro;, 30 min</option>
+    </select></fieldset>
+  <fieldset class="gr"><legend>Giorno</legend><div class="giorni" id="giorni" role="radiogroup" aria-label="Giorno"></div></fieldset>
+  <fieldset class="gr"><legend>Ora <span class="nota">(barrato = occupato)</span></legend><div class="ore" id="ore" role="radiogroup" aria-label="Ora"></div></fieldset>
+  <label class="gr">Il tuo nome<input type="text" id="nome" placeholder="Es. Marco" required></label>
+  <button class="bt bt-rosso bt-largo" type="submit">Conferma il posto</button>
+  <p class="nota">Prenotazione simulata: non viene salvato n&eacute; inviato nulla.</p>
+</form>
+<div class="biglietto" id="conferma" hidden aria-live="polite">
+  <div class="big-testa"><span>Bottega Lucida</span><span>N&deg; <b id="c-num">0042</b></div>
+  <p class="big-nome">Ci vediamo, <b id="c-nome"></b>.</p>
+  <dl><div><dt>Servizio</dt><dd id="c-serv"></dd></div><div><dt>Giorno</dt><dd id="c-giorno"></dd></div><div><dt>Ora</dt><dd id="c-ora"></dd></div><div><dt>Costo</dt><dd id="c-prezzo"></dd></div></dl>
+  <p class="strappo">Tieni questo biglietto</p>
+  <button class="bt bt-linea" type="button" id="c-nuova">Prenota un altro</button>
+</div></div></section>
+<section class="sez sez-carbone" id="contatti">
+  <div class="col col-2">
+    <div><p class="etic etic-chiara">Dove siamo</p>
+      <h2>Via Fondazza, sotto i portici.</h2>
+      <address>Via Fondazza 00<br>40125 Bologna<br><a href="tel:0000000000">Tel. 000 000 0000</a><br><a href="mailto:ciao@bottegalucida.example">ciao@bottegalucida.example</a></address></div>
+    <dl class="orari">
+      <div><dt>Martedì-venerdì</dt><dd>9:30-19:30</dd></div>
+      <div><dt>Sabato</dt><dd>9:00-18:00</dd></div>
+      <div><dt>Domenica e lunedì</dt><dd>chiuso</dd></div>
+      <div><dt>Senza appuntamento</dt><dd>se c&rsquo;&egrave; un buco</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="sez sez-crema indice-sez"><div class="col"><p class="etic">Le pagine della bottega</p><h2>Una pagina per ogni cosa.</h2>
+<ol class="elenco-pagine">
+  <li><a href="servizi.html"><i>02</i><span>Il listino</span><small>Quattro lavori, prezzo e tempo scritti</small></a></li>
+  <li><a href="la-bottega.html"><i>08</i><span>La bottega</span><small>Chi siamo, la storia, gli attrezzi</small></a></li>
+  <li><a href="prodotti.html"><i>07</i><span>Prodotti</span><small>Cosa usiamo, cosa si porta a casa</small></a></li>
+  <li><a href="domande.html"><i>09</i><span>Domande</span><small>Risposte brevi</small></a></li>
+</ol></div></section></main><footer class="piede"><div class="palo"></div><div class="piede-in"><b class="marchio-p">Bottega Lucida</b><p>Via Fondazza 00, 40125 Bologna<br>Tel. 000 000 0000 &middot; ciao@bottegalucida.example</p></div><p class="demo">SITO DEMO. La bottega, i barbieri, i prezzi, le recensioni e i numeri sono inventati e non sono un servizio reale. Nessun dato inserito nei moduli viene inviato o salvato.</p><p class="crediti">Foto Unsplash (licenza Unsplash): poltrone @xalo_mustafa, vetrina @tensees, specchi @wavesbarbershop, taglio @agustinfernandez, barba @onatecan, rasatura @mitchorr, macchinetta @salaheregouane, ferri @joshsorenson, pennello @riosamba, prodotti @dtrinksrph; interni di apertura @reddfrancisco, @orangetiephotography, @snipi.</p></footer><nav class="barra" aria-label="Azioni rapide"><a href="prenota.html">Prenota</a><a href="tel:0000000000">Chiama</a><a href="contatti.html">Dove</a></nav><script src="app.js" defer></script></body></html>

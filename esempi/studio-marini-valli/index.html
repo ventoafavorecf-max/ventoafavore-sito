@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Commercialisti a Bologna · Studio Marini &amp; Valli (sito demo)</title>
+<meta name="description" content="Sito demo di uno studio di commercialisti inventato, a Bologna.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="testa">
+  <a class="marchio" href="index.html"><b>Marini <em>&amp;</em> Valli</b><small>Dottori commercialisti &middot; Bologna</small></a>
+  <nav class="rapida" aria-label="Voci principali"><a href="studio.html">Lo studio</a><a href="servizi.html">Servizi</a><a href="cosa-portare.html">Cosa portare</a><a href="domande.html">Domande</a><a href="contatti.html">Contatti</a></nav>
+  <a class="bt bt-ottone bt-p" href="prenota.html">Prenota 20 minuti</a>
+  <details class="indice"><summary><span>Indice</span></summary>
+    <ol><li><a href="index.html" aria-current=page><i>01</i>Home</a></li><li><a href="studio.html"><i>02</i>Lo studio</a></li><li><a href="servizi.html"><i>03</i>I servizi</a></li><li><a href="contabilita.html"><i>04</i>Contabilità e bilanci</a></li><li><a href="imposte.html"><i>05</i>Dichiarazioni e imposte</a></li><li><a href="partita-iva.html"><i>06</i>Partita IVA e forfettario</a></li><li><a href="societa.html"><i>07</i>Aprire una società</a></li><li><a href="paghe.html"><i>08</i>Paghe e personale</a></li><li><a href="cosa-portare.html"><i>09</i>Cosa devo portare</a></li><li><a href="domande.html"><i>10</i>Domande frequenti</a></li><li><a href="prenota.html"><i>11</i>Prenota 20 minuti</a></li><li><a href="contatti.html"><i>12</i>Contatti e orari</a></li></ol>
+  </details>
+</header>
+<main>
+<section class="dicono" aria-label="Cosa dicono i clienti">
+  <div class="dicono-voto"><b>4,9</b><span>su 5 &middot; 87 recensioni <i>(demo)</i></span></div>
+  <div class="dicono-fila" tabindex="0">
+    <blockquote><p>«Mi hanno spiegato il forfettario in venti minuti. Prima non ci capivo niente.»</p><footer>Elisa R. &middot; grafica freelance</footer></blockquote>
+    <blockquote><p>«Il foglio mensile di una pagina è la cosa che mi ha convinto a restare.»</p><footer>Paolo B. &middot; falegnameria</footer></blockquote>
+    <blockquote><p>«Hanno seguito la costituzione della srl senza che io dovessi rincorrere nessuno.»</p><footer>Giulia e Marco &middot; studio di architettura</footer></blockquote>
+    <blockquote><p>«Rispondono alle email entro un giorno. Sempre.»</p><footer>Anna T. &middot; negozio di libri</footer></blockquote>
+  </div>
+</section>
+<section class="eroe">
+  <div class="eroe-in">
+    <p class="etic">Dottori commercialisti &middot; Bologna</p>
+    <h1>Conti chiari,<br><em>sotto i portici.</em></h1>
+    <p class="eroe-sotto">Contabilità, imposte, partita IVA e società per professionisti e piccole imprese. Una persona sola che risponde, e un foglio di una pagina ogni mese.</p>
+    <div class="eroe-bt"><a class="bt bt-ottone" href="prenota.html">Prenota 20 minuti</a><a class="bt bt-linea" href="servizi.html">Vedi i servizi</a></div>
+  </div>
+  <figure class="eroe-foto duo"><img src="img/portico.jpg" alt="I portici di Bologna in una fuga di colonne e archi" width="1100" height="1465"></figure>
+</section>
+<section class="numeri" aria-label="Lo studio in numeri">
+  <div><b data-n="38">38</b><span>anni di studio</span></div>
+  <div><b data-n="412">412</b><span>clienti seguiti</span></div>
+  <div><b data-n="20">20</b><span>minuti per la prima consulenza</span></div>
+</section>
+<section class="sez sez-carta" id="scegli">
+  <div class="col">
+    <p class="etic">Prima di venire</p>
+    <h2>Tre domande, e Le diciamo cosa portare.</h2>
+    <form class="sceglitore" id="sceglitore" onsubmit="return false">
+      <label class="sel"><span><i>1</i>Chi è?</span>
+        <select id="s-chi">
+          <option value="dip">Lavoratore dipendente o pensionato</option>
+          <option value="piva" selected>Libero professionista con partita IVA</option>
+          <option value="soc">Società o imprenditore</option>
+        </select></label>
+      <label class="sel"><span><i>2</i>Cosa Le serve?</span>
+        <select id="s-cosa">
+          <option value="dich">La dichiarazione dei redditi</option>
+          <option value="aprire">Aprire una posizione</option>
+          <option value="gest" selected>Una gestione continua</option>
+        </select></label>
+      <label class="sel"><span><i>3</i>Quando?</span>
+        <select id="s-quando">
+          <option value="ora">Il prima possibile</option>
+          <option value="mese" selected>Entro il mese</option>
+          <option value="calma">Senza fretta</option>
+        </select></label>
+    </form>
+    <div class="esito" id="esito" aria-live="polite">
+      <div class="esito-t">
+        <p class="esito-nome" id="e-nome"></p>
+        <p id="e-testo"></p>
+      </div>
+      <dl class="esito-dati">
+        <div><dt>Prezzo</dt><dd id="e-prezzo"></dd></div>
+        <div><dt>Durata</dt><dd id="e-durata"></dd></div>
+      </dl>
+      <div class="esito-lista">
+        <p class="etic">Portate con Lei</p>
+        <ul id="e-docs"></ul>
+      </div>
+      <a class="bt bt-inchiostro" id="e-vai" href="prenota.html">Fissa i 20 minuti</a>
+    </div>
+  </div>
+</section>
+<section class="sez sez-avorio" id="foglio">
+  <div class="col foglio-sez">
+    <div>
+      <p class="etic">Il foglio di una pagina</p>
+      <h2>Ogni mese, una pagina con i Suoi numeri.</h2>
+      <p class="testo">Non un fascio di tabelle: una pagina sola. Quanto ha fatturato, quanto va versato, quanto &egrave; gi&agrave; messo da parte. Scelga un mese e guardi un esempio.</p>
+      <div class="mesi" id="mesi" role="radiogroup" aria-label="Mese"></div>
+    </div>
+    <div class="foglio" aria-live="polite">
+      <div class="foglio-testa"><span>Studio Marini &amp; Valli</span><b id="f-mese">Marzo</b></div>
+      <dl>
+        <div class="foglio-riga"><dt><span>Fatturato del mese</span><span id="f-pf">100%</span></dt><dd id="f-fatt">0</dd><div class="barra-f"><i id="b-fatt"></i></div></div>
+        <div class="foglio-riga"><dt><span>Tasse e contributi da mettere da parte</span><span id="f-pt">0%</span></dt><dd id="f-tasse">0</dd><div class="barra-f"><i id="b-tasse"></i></div></div>
+        <div class="foglio-riga"><dt><span>Resta a Lei</span><span id="f-pr">0%</span></dt><dd id="f-resta">0</dd><div class="barra-f"><i id="b-resta"></i></div></div>
+      </dl>
+      <div class="timbro-area"><div class="timbro" id="timbro" aria-hidden="true"><span>Registrato</span><b id="t-mese">MAR 2026</b><span>Marini &amp; Valli &middot; demo</span></div></div>
+      <p class="foglio-fine"><b>Prossima scadenza:</b> <span id="f-scad"></span><br>Dati inventati per il sito demo. Esempio di libero professionista in regime forfettario.</p>
+    </div>
+  </div>
+</section>
+<section class="sez sez-avorio" id="prenota-home">
+  <div class="col col-stretta">
+    <p class="etic">Appuntamento</p>
+    <h2>Scelga il giorno e l’ora.</h2>
+    <form class="prenotazione" id="prenota" onsubmit="return false">
+  <div class="gr">
+    <p class="etic">Giorno</p>
+    <div class="giorni" id="giorni" role="radiogroup" aria-label="Giorno"></div>
+  </div>
+  <div class="gr">
+    <p class="etic">Ora <span class="nota">(barrato = occupato)</span></p>
+    <div class="ore" id="ore" role="radiogroup" aria-label="Ora"></div>
+  </div>
+  <div class="gr">
+    <p class="etic">Di cosa si tratta?</p>
+    <select id="motivo">
+      <option>Dichiarazione dei redditi</option><option>Partita IVA</option><option>Aprire una società</option>
+      <option>Contabilità e bilanci</option><option>Paghe e personale</option><option>Non lo so ancora</option>
+    </select>
+  </div>
+  <label class="gr">Nome e cognome
+    <input id="nome" type="text" placeholder="Es. Elisa Rossi" autocomplete="off">
+  </label>
+  <button class="bt bt-inchiostro bt-largo" type="submit">Conferma l’appuntamento</button>
+  <p class="nota">Prenotazione simulata: non viene salvato né inviato nulla. La prima consulenza di 20 minuti è gratuita.</p>
+</form>
+<div class="conferma" id="conferma" hidden aria-live="polite">
+  <p class="etic">Appuntamento fissato</p>
+  <p class="conf-titolo">Vi aspettiamo, <span id="c-nome"></span>.</p>
+  <dl>
+    <div><dt>Giorno</dt><dd id="c-giorno"></dd></div>
+    <div><dt>Ora</dt><dd id="c-ora"></dd></div>
+    <div><dt>Durata</dt><dd>20 minuti</dd></div>
+    <div><dt>Argomento</dt><dd id="c-motivo"></dd></div>
+    <div><dt>Dove</dt><dd>Via Santo Stefano 00, Bologna</dd></div>
+  </dl>
+  <p class="nota">Per cambiare o annullare telefonate allo 000 000 0000 entro il giorno prima.</p>
+  <button class="bt bt-linea" id="c-nuova" type="button">Cambia appuntamento</button>
+</div>
+  </div>
+</section>
+<section class="sez sez-notte" id="contatti">
+  <div class="col col-2">
+    <div>
+      <p class="etic etic-chiara">Lo studio</p>
+      <h2>Via Santo Stefano, a due passi dalle sette chiese.</h2>
+      <address>Via Santo Stefano 00<br>40125 Bologna<br>
+        <a href="tel:0000000000">Tel. 000 000 0000</a><br>
+        <a href="mailto:studio@marini-valli.example">studio@marini-valli.example</a></address>
+    </div>
+    <dl class="orari">
+      <div><dt>Lunedì-venerdì</dt><dd>9:00-13:00 &middot; 14:30-18:00</dd></div>
+      <div><dt>Sabato</dt><dd>su appuntamento</dd></div>
+      <div><dt>Prima consulenza</dt><dd>20 minuti, gratuita</dd></div>
+    </dl>
+  </div>
+</section>
+<section class="sez sez-avorio indice-sez">
+  <div class="col">
+    <p class="etic">Le pagine dello studio</p>
+    <ol class="elenco-pagine">
+      <li><a href="studio.html"><i>02</i><span>Lo studio</span><small>Chi siamo e come lavoriamo</small></a></li>
+      <li><a href="servizi.html"><i>03</i><span>I servizi</span><small>Cinque pagine, una per ogni cosa</small></a></li>
+      <li><a href="cosa-portare.html"><i>09</i><span>Cosa devo portare</span><small>La lista, per ogni pratica</small></a></li>
+      <li><a href="domande.html"><i>10</i><span>Domande frequenti</span><small>Le risposte brevi</small></a></li>
+    </ol>
+  </div>
+</section>
+</main>
+<footer class="piede">
+  <div class="piede-in">
+    <p class="marchio-p">Marini &amp; Valli</p>
+    <p>Via Santo Stefano 00, 40125 Bologna<br>Tel. 000 000 0000 &middot; studio@marini-valli.example</p>
+    <p>Lunedì-venerdì 9:00-13:00 e 14:30-18:00. Sabato su appuntamento.</p>
+  </div>
+  <p class="demo">SITO DEMO. Lo studio, i professionisti, i prezzi, le recensioni e i numeri sono inventati e non costituiscono consulenza. Nessun dato inserito nei moduli viene inviato o salvato.</p>
+  <p class="crediti">Foto Unsplash (licenza Unsplash): portici <a href="https://unsplash.com/@beamehr">@beamehr</a>, via <a href="https://unsplash.com/@maxniceman">@maxniceman</a>, corridoio <a href="https://unsplash.com/@danielsessler">@danielsessler</a>, portico rosso <a href="https://unsplash.com/@hugo1951">@hugo1951</a>, torri e arco <a href="https://unsplash.com/@grwood">@grwood</a>, San Petronio <a href="https://unsplash.com/@arnosenoner">@arnosenoner</a>, scrivania <a href="https://unsplash.com/@jakubzerdzicki">@jakubzerdzicki</a>, moduli <a href="https://unsplash.com/@kellysikkema">@kellysikkema</a>, documenti <a href="https://unsplash.com/@2hmedia">@2hmedia</a>, pennino <a href="https://unsplash.com/@viajeenparacaidas">@viajeenparacaidas</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

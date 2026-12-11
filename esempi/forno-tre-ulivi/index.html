@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pizzeria a Lecce con forno a legna · Forno Tre Ulivi (sito demo)</title>
+<meta name="description" content="Sito demo di una pizzeria inventata di Lecce.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<header class="testa">
+  <a class="marchio" href="index.html">Forno <em>Tre</em> Ulivi</a>
+  <nav class="nav" aria-label="Pagine del sito"><a href="menu.html">Menu</a><a href="componi.html">Componi la tua pizza</a><a href="storia.html">Il forno</a><a href="dove.html">Dove e orari</a></nav>
+  <a class="btn btn-pieno btn-piccolo" href="prenota.html">Prenota</a>
+</header>
+<div class="fuoco" role="status"><span class="brace" aria-hidden="true"></span><span>Forno acceso</span><b><span id="f-temp">438</span> &deg;C</b><span class="fuoco-tra">prossima infornata tra <b id="f-tempo">03:12</b></span></div>
+<section class="recensioni" aria-label="Recensioni dei clienti">
+  <div class="rec-voto">
+    <p class="rec-num">4,8</p>
+    <p class="rec-stelle" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+    <p class="rec-conto">212 recensioni <span>(demo)</span></p>
+  </div>
+  <div class="rec-fila" tabindex="0">
+    <blockquote><p>La crosta fa le bolle nere e dentro è morbida. Siamo tornati tre sere di fila.</p><footer>Chiara M. &middot; Lecce</footer></blockquote>
+    <blockquote><p>Il fuoco si vede dal tavolo e la pizza arriva in due minuti dal forno. Olio buonissimo.</p><footer>Giorgio T. &middot; Brindisi</footer></blockquote>
+    <blockquote><p>Ho composto la mia con le olive nere e il basilico. Venuta come la volevo.</p><footer>Marta S. &middot; Milano</footer></blockquote>
+    <blockquote><p>Prenotato dal telefono in un minuto, tavolo pronto all’ora giusta.</p><footer>Luca D. &middot; Bari</footer></blockquote>
+  </div>
+</section>
+<section class="eroe" style="--foto:url(img/forno.jpg)">
+  <div class="eroe-in">
+    <p class="occhiello occhiello-chiaro">Lecce &middot; pizzeria con forno a legna</p>
+    <h1>Il fuoco acceso dal mattino, <em>la pizza quando arrivate.</em></h1>
+    <div class="eroe-bt">
+      <a class="btn btn-pieno" href="prenota.html">Prenota un tavolo</a>
+      <a class="btn btn-linea-chiaro" href="componi.html">Componi la tua pizza</a>
+    </div>
+  </div>
+</section>
+<section class="blocco blocco-chiaro" id="scegli">
+  <div class="colonna">
+    <p class="occhiello">Tre domande, una proposta</p>
+    <h2>Che serata vuoi fare?</h2>
+    <form class="domande" id="domande" onsubmit="return false">
+      <fieldset>
+        <legend><span>1</span> Quanti siete?</legend>
+        <label class="chip"><input type="radio" name="q1" value="1" checked><span>1-2 persone</span></label>
+        <label class="chip"><input type="radio" name="q1" value="3"><span>3-4 persone</span></label>
+        <label class="chip"><input type="radio" name="q1" value="5"><span>5 o più</span></label>
+      </fieldset>
+      <fieldset>
+        <legend><span>2</span> Dove mangiate?</legend>
+        <label class="chip"><input type="radio" name="q2" value="tavolo" checked><span>Al tavolo</span></label>
+        <label class="chip"><input type="radio" name="q2" value="asporto"><span>Asporto</span></label>
+        <label class="chip"><input type="radio" name="q2" value="casa"><span>A casa</span></label>
+      </fieldset>
+      <fieldset>
+        <legend><span>3</span> Quanta fame?</legend>
+        <label class="chip"><input type="radio" name="q3" value="pizza" checked><span>Una pizza</span></label>
+        <label class="chip"><input type="radio" name="q3" value="antipasto"><span>Pizza e antipasto</span></label>
+        <label class="chip"><input type="radio" name="q3" value="completo"><span>Serata completa</span></label>
+      </fieldset>
+    </form>
+    <div class="proposta" id="proposta" aria-live="polite">
+      <p class="proposta-nome" id="p-nome"></p>
+      <p class="proposta-testo" id="p-testo"></p>
+      <dl class="proposta-dati">
+        <div><dt>Prezzo</dt><dd id="p-prezzo"></dd></div>
+        <div><dt>Durata</dt><dd id="p-durata"></dd></div>
+      </dl>
+      <a class="btn btn-pieno" id="p-vai" href="prenota.html">Prenota questa formula</a>
+    </div>
+  </div>
+</section>
+<section class="blocco blocco-sabbia" id="prenota-home">
+  <div class="colonna">
+    <p class="occhiello">Prenotazione</p>
+    <h2>Scegli giorno e ora.</h2>
+    <form class="prenota" id="prenota" onsubmit="return false">
+  <div class="gruppo">
+    <p class="etichetta">Giorno</p>
+    <div class="giorni" id="giorni" role="radiogroup" aria-label="Giorno"></div>
+  </div>
+  <div class="gruppo">
+    <p class="etichetta">Ora <span class="nota">(completo = esaurito)</span></p>
+    <div class="ore" id="ore" role="radiogroup" aria-label="Ora"></div>
+  </div>
+  <div class="riga2">
+    <label class="campo">Persone
+      <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select>
+    </label>
+    <label class="campo">Nome per la prenotazione
+      <input id="nome" type="text" placeholder="Es. Famiglia Rossi" autocomplete="off">
+    </label>
+  </div>
+  <button class="btn btn-pieno btn-largo" id="conferma" type="submit">Conferma prenotazione</button>
+  <p class="nota">Prenotazione simulata: non viene salvato né inviato nulla.</p>
+</form>
+<div class="ricevuta" id="ricevuta" hidden aria-live="polite">
+  <p class="ric-titolo">Tavolo prenotato</p>
+  <p class="ric-sotto">Forno Tre Ulivi &middot; Lecce</p>
+  <dl>
+    <div><dt>Nome</dt><dd id="r-nome"></dd></div>
+    <div><dt>Giorno</dt><dd id="r-giorno"></dd></div>
+    <div><dt>Ora</dt><dd id="r-ora"></dd></div>
+    <div><dt>Persone</dt><dd id="r-pers"></dd></div>
+    <div><dt>Codice</dt><dd id="r-cod"></dd></div>
+  </dl>
+  <p class="ric-fine">Vi aspettiamo. Se fate tardi più di venti minuti, chiamate lo 000 000 0000.</p>
+  <button class="btn btn-linea" id="r-nuova" type="button">Cambia prenotazione</button>
+</div>
+  </div>
+</section>
+<section class="blocco blocco-scuro" id="contatti">
+  <div class="colonna colonna-2">
+    <div>
+      <p class="occhiello">Dove siamo</p>
+      <h2>Vicino alle mura, sotto i tre ulivi.</h2>
+      <address>
+        Via dei Tre Ulivi 12<br>73100 Lecce<br>
+        <a href="tel:0000000000">Tel. 000 000 0000</a><br>
+        <a href="mailto:info@forno-tre-ulivi.example">info@forno-tre-ulivi.example</a>
+      </address>
+      <p><a class="btn btn-linea-chiaro" href="dove.html">Orari e come arrivare</a></p>
+    </div>
+    <ul class="orari">
+      <li><span>Martedì-giovedì</span><b>12:30-14:30 &middot; 19:00-23:00</b></li>
+      <li><span>Venerdì-sabato</span><b>12:30-14:30 &middot; 19:00-23:30</b></li>
+      <li><span>Domenica</span><b>12:30-15:00 &middot; 19:00-23:00</b></li>
+      <li><span>Lunedì</span><b>chiuso</b></li>
+    </ul>
+  </div>
+</section>
+<section class="blocco blocco-chiaro porte">
+  <div class="colonna">
+    <p class="occhiello">Il resto del sito</p>
+    <div class="porte-fila">
+      <a class="porta" href="menu.html" style="--foto:url(img/pizza.jpg)"><span>Il menu</span><small>Pizze, fritti, dolci</small></a>
+      <a class="porta" href="componi.html" style="--foto:url(img/base.jpg)"><span>Componi</span><small>La tua pizza, pezzi veri</small></a>
+      <a class="porta" href="storia.html" style="--foto:url(img/ulivi.jpg)"><span>Il forno</span><small>Gli ulivi e il fuoco</small></a>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="piede-in">
+    <div>
+      <p class="marchio marchio-piede">Forno <em>Tre</em> Ulivi</p>
+      <p>Via dei Tre Ulivi 12, 73100 Lecce<br>Tel. 000 000 0000 &middot; info@forno-tre-ulivi.example</p>
+    </div>
+    <div>
+      <p class="mini">Martedì-domenica: pranzo 12:30-14:30 &middot; cena 19:00-23:00<br>Lunedì chiuso.</p>
+    </div>
+  </div>
+  <p class="demo">SITO DEMO. La pizzeria, i nomi, le recensioni, i prezzi e i numeri sono inventati. Nessun dato inserito nei moduli viene inviato o salvato.</p>
+  <p class="crediti">Foto Unsplash (licenza Unsplash): forno <a href="https://unsplash.com/photos/vHRFraV4U00">@fabrizio_photopf</a>, pizza <a href="https://unsplash.com/photos/40OJLYVWeeM">@nik_owens</a>, ulivi <a href="https://unsplash.com/photos/CWwYdFYKIw0">@mathildero</a>; costruttore, tutto ritagliato da pizze vere: base senza guarnizioni <a href="https://unsplash.com/photos/cC0_UO1Obg4">@aurel__lens</a>, burrata e rucola <a href="https://unsplash.com/photos/60nzTP7_hMQ">@shouravsheikh</a>, fior di latte e basilico <a href="https://unsplash.com/photos/T0q4_yyQ4Hg">@shouravsheikh</a>, olive e funghi <a href="https://unsplash.com/photos/a66sGfOnnqQ">@shouravsheikh</a>, salame <a href="https://unsplash.com/photos/xIqVfW8XUt4">@slashiophotography</a>, pomodori <a href="https://unsplash.com/photos/sgmS2e95QO0">@mockupgraphics</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

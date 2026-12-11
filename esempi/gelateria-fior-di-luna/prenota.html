@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Prenota · Gelateria Fior di Luna (sito demo)</title>
+<meta name="description" content="Sito demo di una gelateria inventata di Verona.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="">
+<header class="testa">
+  <a class="marchio" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 21 10.5 10.5 0 0 1 21 3.5z" fill="#f8e07a" stroke="#16423c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="1.4" fill="#e8647c"/></svg>Fior di <em>Luna</em></a>
+  <nav class="nav" aria-label="Pagine del sito"><a href="gusti.html">I gusti</a><a href="componi.html">Componi il tuo gelato</a><a href="menu.html">Coni e coppette</a><a href="storia.html">La gelateria</a><a href="dove.html">Dove e orari</a></nav>
+  <a class="btn btn-pieno btn-piccolo" href="prenota.html">Prenota</a>
+</header>
+<div class="nastro" aria-hidden="true"><div class="nastro-in"><span>Pistacchio</span><i>&bull;</i><span>Cioccolato fondente</span><i>&bull;</i><span>Fragola</span><i>&bull;</i><span>Nocciola e caramello</span><i>&bull;</i><span>Limone</span><i>&bull;</i><span>Fior di fragola</span><i>&bull;</i><span>Panna montata</span><i>&bull;</i><span>Granella di nocciole</span><i>&bull;</i><span>Cialda croccante</span><i>&bull;</i><span>Pistacchio</span><i>&bull;</i><span>Cioccolato fondente</span><i>&bull;</i><span>Fragola</span><i>&bull;</i><span>Nocciola e caramello</span><i>&bull;</i><span>Limone</span><i>&bull;</i><span>Fior di fragola</span><i>&bull;</i><span>Panna montata</span><i>&bull;</i><span>Granella di nocciole</span><i>&bull;</i><span>Cialda croccante</span><i>&bull;</i></div></div>
+<section class="blocco">
+  <div class="colonna" style="max-width:760px">
+    <p class="occhiello">Prenota</p>
+    <h1 style="font-size:clamp(2rem,6vw,3.4rem)">Un tavolo per il gelato</h1>
+    <p class="muto" style="margin-top:10px">Scegli giorno, ora e persone. Quello che vedi è una conferma di prova: non parte niente e niente viene salvato. Se vuoi solo ritirare un gelato, <a href="componi.html"><b>componilo qui</b></a>.</p>
+    <form class="modulo" id="prenota">
+      <div><p class="etichetta">Giorno</p><div class="giorni" id="giorni" role="radiogroup" aria-label="Giorno"></div></div>
+      <div><p class="etichetta">Ora <span class="muto" style="font-weight:400">(barrata = completo)</span></p><div class="ore" id="ore" role="radiogroup" aria-label="Ora"></div></div>
+      <div><label for="pers">Quante persone</label><select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></div>
+      <div><label for="nome">Il tuo nome</label><input id="nome" autocomplete="off" placeholder="Come ti chiami"></div>
+      <p class="avviso" id="p-avviso" role="status"></p>
+      <div><button class="btn btn-pieno" type="submit">Prenota il tavolo</button></div>
+    </form>
+    <div class="ricevuta" id="ricevuta" hidden>
+      <h3>Tavolo prenotato (prova)</h3>
+      <dl>
+        <dt>Nome</dt><dd id="r-nome"></dd>
+        <dt>Giorno</dt><dd id="r-giorno"></dd>
+        <dt>Ora</dt><dd id="r-ora"></dd>
+        <dt>Persone</dt><dd id="r-pers"></dd>
+        <dt>Codice</dt><dd id="r-cod"></dd>
+      </dl>
+      <p class="muto" style="font-size:.9rem;margin-bottom:12px">Nessuna email è stata inviata. Questa è solo una prova.</p>
+      <button class="btn btn-piccolo" id="r-nuova" type="button">Nuova prenotazione</button>
+    </div>
+  </div>
+</section>
+<footer class="piede">
+  <div class="piede-in">
+    <div>
+      <a class="marchio" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 3.5A13 13 0 1 0 28.5 21 10.5 10.5 0 0 1 21 3.5z" fill="#f8e07a" stroke="#16423c" stroke-width="2.2" stroke-linejoin="round"/><circle cx="23.5" cy="9" r="1.4" fill="#e8647c"/></svg>Fior di <em>Luna</em></a>
+      <p style="margin-top:10px">Via della Luna 7, 37121 Verona<br>Tel. 000 000 0000 &middot; ciao@fior-di-luna.example</p>
+    </div>
+    <div>
+      <p>Tutti i giorni dalle 12:00 alle 23:00<br>Venerdì e sabato fino alle 24:00.</p>
+    </div>
+  </div>
+  <p class="demo">SITO DEMO. La gelateria, i nomi, le recensioni, i prezzi e i numeri sono inventati. Nessun dato inserito nei moduli viene inviato o salvato.</p>
+  <p class="crediti">Foto Unsplash (licenza Unsplash). Pagine: mano con cono <a href="https://unsplash.com/photos/k9YuEwhnxpA">@sheri_silver</a>, vetrina dei gusti <a href="https://unsplash.com/photos/Ix5gapaze_E">@haberdoedas</a> e <a href="https://unsplash.com/photos/eUEAqCG0ULg">@haberdoedas</a>, insegna <a href="https://unsplash.com/photos/tvrMPtnb7rY">@spencerdavis</a>, cono con scaglie <a href="https://unsplash.com/photos/PfIzX6BwnZs">@carlos95lugo</a>, cono nel bicchiere <a href="https://unsplash.com/photos/_Gmyge1Sais">@carlos95lugo</a>. Costruttore, tutto ritagliato da foto vere: cono vuoto <a href="https://unsplash.com/photos/Rz5o0osnN6Q">@picoftasty</a>; cioccolato <a href="https://unsplash.com/photos/tVs-nga-tpo">@ikredenets</a>; nocciola e caramello <a href="https://unsplash.com/photos/wdPRm0jNMIo">@naturearchitecturephotos</a>; fragola <a href="https://unsplash.com/photos/Z54FRHZugQg">@henrykhroch</a>; fior di fragola <a href="https://unsplash.com/photos/juR5EIjKu5k">@tommaomaoer</a>; pistacchio e coppetta <a href="https://unsplash.com/photos/Q6uTgpjlE7A">@ninjason</a>; limone <a href="https://unsplash.com/photos/a7B4MtrNycM">@carlos95lugo</a>; panna <a href="https://unsplash.com/photos/Ut7cgXN13Wc">@spexypants</a>; cialda <a href="https://unsplash.com/photos/DQawRQcu-88">@rens23</a>; sciroppo <a href="https://unsplash.com/photos/IjQ5YKHFyMw">@tamanna_rumee</a>; granella <a href="https://unsplash.com/photos/NwmqEnnQNw4">@fermtz05</a> e <a href="https://unsplash.com/photos/LL8U00E5UgA">@fermtz05</a>.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
