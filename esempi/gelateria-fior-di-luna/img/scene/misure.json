@@ -1,0 +1,397 @@
+{
+ "coppetta:pistacchio": {
+  "file": "coppetta-pistacchio.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    449,
+    83,
+    395
+   ]
+  ]
+ },
+ "coppetta:cioccolato": {
+  "file": "coppetta-cioccolato.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    447,
+    81,
+    371
+   ]
+  ]
+ },
+ "coppetta:nocciola": {
+  "file": "coppetta-nocciola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    444,
+    78,
+    347
+   ]
+  ]
+ },
+ "coppetta:fiordifragola": {
+  "file": "coppetta-fiordifragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    455,
+    81,
+    378
+   ]
+  ]
+ },
+ "coppetta:limone": {
+  "file": "coppetta-limone.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    447,
+    74,
+    376
+   ]
+  ]
+ },
+ "coppetta:fragola": {
+  "file": "coppetta-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    451,
+    84,
+    388
+   ]
+  ]
+ },
+ "coppetta:pistacchio+fragola": {
+  "file": "coppetta-pistacchio-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    317,
+    87,
+    262
+   ],
+   [
+    579,
+    122,
+    262
+   ]
+  ]
+ },
+ "coppetta:cioccolato+fragola": {
+  "file": "coppetta-cioccolato-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    312,
+    87,
+    267
+   ],
+   [
+    579,
+    123,
+    267
+   ]
+  ]
+ },
+ "coppetta:nocciola+fragola": {
+  "file": "coppetta-nocciola-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    344,
+    83,
+    235
+   ],
+   [
+    579,
+    123,
+    235
+   ]
+  ]
+ },
+ "coppetta:nocciola+limone": {
+  "file": "coppetta-nocciola-limone.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    341,
+    84,
+    258
+   ],
+   [
+    599,
+    116,
+    258
+   ]
+  ]
+ },
+ "coppetta:limone+fragola": {
+  "file": "coppetta-limone-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    306,
+    85,
+    273
+   ],
+   [
+    579,
+    123,
+    273
+   ]
+  ]
+ },
+ "coppetta:fiordifragola+fragola": {
+  "file": "coppetta-fiordifragola-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    323,
+    93,
+    256
+   ],
+   [
+    579,
+    122,
+    256
+   ]
+  ]
+ },
+ "coppetta:pistacchio+cioccolato": {
+  "file": "coppetta-pistacchio-cioccolato.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    309,
+    88,
+    276
+   ],
+   [
+    585,
+    123,
+    276
+   ]
+  ]
+ },
+ "coppetta:cioccolato+nocciola": {
+  "file": "coppetta-cioccolato-nocciola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    308,
+    88,
+    334
+   ],
+   [
+    642,
+    114,
+    334
+   ]
+  ]
+ },
+ "coppetta:pistacchio+nocciola": {
+  "file": "coppetta-pistacchio-nocciola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    311,
+    87,
+    297
+   ],
+   [
+    608,
+    116,
+    297
+   ]
+  ]
+ },
+ "coppetta:pistacchio+fiordifragola": {
+  "file": "coppetta-pistacchio-fiordifragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    309,
+    88,
+    254
+   ],
+   [
+    563,
+    129,
+    254
+   ]
+  ]
+ },
+ "coppetta:cioccolato+limone": {
+  "file": "coppetta-cioccolato-limone.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    309,
+    92,
+    294
+   ],
+   [
+    603,
+    123,
+    294
+   ]
+  ]
+ },
+ "coppetta:nocciola+fiordifragola": {
+  "file": "coppetta-nocciola-fiordifragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    304,
+    85,
+    260
+   ],
+   [
+    564,
+    128,
+    260
+   ]
+  ]
+ },
+ "coppetta:limone+fiordifragola": {
+  "file": "coppetta-limone-fiordifragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    307,
+    85,
+    256
+   ],
+   [
+    563,
+    126,
+    256
+   ]
+  ]
+ },
+ "coppetta:cioccolato+fiordifragola": {
+  "file": "coppetta-cioccolato-fiordifragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    306,
+    86,
+    262
+   ],
+   [
+    568,
+    127,
+    262
+   ]
+  ]
+ },
+ "cono:pistacchio+fragola": {
+  "file": "cono-pistacchio-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    365,
+    90,
+    172
+   ],
+   [
+    537,
+    113,
+    172
+   ]
+  ]
+ },
+ "cono:cioccolato+fragola": {
+  "file": "cono-cioccolato-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    369,
+    89,
+    167
+   ],
+   [
+    536,
+    114,
+    167
+   ]
+  ]
+ },
+ "cono:nocciola+fragola": {
+  "file": "cono-nocciola-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    378,
+    86,
+    159
+   ],
+   [
+    537,
+    114,
+    159
+   ]
+  ]
+ },
+ "cono:fiordifragola+fragola": {
+  "file": "cono-fiordifragola-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    382,
+    93,
+    154
+   ],
+   [
+    536,
+    114,
+    154
+   ]
+  ]
+ },
+ "cono:limone+fragola": {
+  "file": "cono-limone-fragola.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    365,
+    88,
+    171
+   ],
+   [
+    536,
+    114,
+    171
+   ]
+  ]
+ }
+}
