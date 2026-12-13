@@ -7,6 +7,7 @@
 <title>Componi il tuo gelato · Gelateria Fior di Luna (sito demo)</title>
 <meta name="description" content="Sito demo di una gelateria inventata di Verona.">
 <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="img/scene/coppetta-fiordifragola.webp" type="image/webp" fetchpriority="high">
 </head>
 <body class="">
 <header class="testa">
@@ -21,7 +22,7 @@
     <h1 style="font-size:clamp(2rem,6vw,3.4rem);margin-bottom:6px">Componi il tuo gelato</h1>
     <p class="muto" style="margin-bottom:20px">Coppetta con uno o due gusti, poi le guarnizioni. Sono foto vere.</p>
     <div class="cost">
-      <div class="tela-wrap"><div class="tela" id="tela" aria-label="Il tuo gelato"><div class="pill" id="pill"><span class="nb">0,00 &euro;</span></div></div></div>
+      <div class="tela-wrap"><div class="tela" id="tela" aria-label="Il tuo gelato"><div class="pill" id="pill">0,00 &euro;</div></div></div>
       <div>
         <p class="passo">1 &middot; Cono o coppetta</p>
         <div class="segm" role="group" aria-label="Contenitore"><button type="button" data-c="cono" aria-pressed="false">Cono</button><button type="button" data-c="coppetta" aria-pressed="true">Coppetta</button></div>
@@ -30,7 +31,7 @@
         <p class="passo">3 &middot; Le guarnizioni</p>
         <div class="lista-top" id="lista-top"></div>
         <p class="avviso" id="avviso" role="status"></p>
-        <div class="cost-tot"><span id="b-nome">Cono vuoto: scegli i gusti</span><b id="b-prezzo"><span class="nb">0,00 €</span></b></div>
+        <div class="cost-tot"><span id="b-nome">Cono vuoto: scegli i gusti</span><b id="b-prezzo">0,00 €</b></div>
         <p id="b-elenco"></p>
         <div class="azioni">
           <button class="btn btn-pieno" id="b-ordina" type="button">Ordina</button>

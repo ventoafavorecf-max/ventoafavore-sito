@@ -36,10 +36,10 @@ h3{font-size:1.3rem}
 .btn[disabled]{opacity:.45;cursor:not-allowed}
 
 /* nastro dei gusti */
-.nastro{overflow:hidden;background:var(--abete);color:var(--panna);padding:9px 0;white-space:nowrap}
-.nastro-in{display:inline-block;animation:scorri 38s linear infinite;font:400 .95rem/1 var(--tit);letter-spacing:.04em}
+.nastro{overflow:hidden;background:var(--menta);color:var(--abete);padding:5px 0;white-space:nowrap;border-bottom:1px solid var(--menta-s)}
+.nastro-in{display:inline-block;animation:scorri 38s linear infinite;font:400 .84rem/1 var(--tit);letter-spacing:.05em}
 .nastro-in span{margin:0 18px}
-.nastro-in i{font-style:normal;color:var(--limone)}
+.nastro-in i{font-style:normal;color:#e8667f}
 @keyframes scorri{to{transform:translateX(-50%)}}
 
 /* eroe */
@@ -63,7 +63,7 @@ h3{font-size:1.3rem}
 .gusti-fila{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
 .gusto{position:relative;border:2px solid var(--abete);border-radius:var(--r);padding:14px 12px 16px;background:var(--latte);text-align:center;box-shadow:0 5px 0 var(--abete);display:flex;flex-direction:column;gap:6px}
 .gusto .vis{height:128px;display:flex;align-items:flex-end;justify-content:center;border-radius:18px 18px 8px 8px;margin-bottom:4px;padding:6px 6px 0}
-.gusto .vis img{max-height:112px;width:auto;max-width:100%;filter:drop-shadow(0 4px 4px rgba(40,25,15,.3))}
+.gusto .vis img{max-height:112px;width:auto;max-width:100%;filter:drop-shadow(0 5px 5px rgba(40,25,15,.28))}
 .gusto h3{font-size:1.12rem}
 .gusto p{font-size:.88rem;color:var(--muto);line-height:1.4}
 .etichette{display:flex;gap:5px;flex-wrap:wrap;justify-content:center}
@@ -126,10 +126,10 @@ h3{font-size:1.3rem}
 .cost{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
 .cost>*{min-width:0}
 .cost>div:last-child{padding-bottom:90px}
-.tela-wrap{position:sticky;top:0;z-index:6;width:100%;max-width:none;margin:0;padding:6px 0 10px;background:var(--panna);box-shadow:0 10px 10px -8px rgba(28,25,23,.28)}
+.tela-wrap{position:sticky;top:0;z-index:6;width:100%;max-width:none;margin:0;padding:6px 0 10px;background:var(--panna)}
 /* telefono: la fascia dell'anteprima e' a tutta larghezza e opaca, la lista scorre SOTTO la fascia; la tela e' piccola (circa 28% dell'altezza) cosi' i comandi restano leggibili */
-.cost .tela-wrap .tela{width:min(100%,max(112px,calc(28svh/1.24)));margin:0 auto;border-radius:22px;box-shadow:4px 4px 0 var(--abete)}
-html{scroll-padding-top:calc(28svh + 28px)}
+.cost .tela-wrap .tela{width:min(100%,max(130px,calc(32svh/1.24)));margin:0 auto;border-radius:22px;box-shadow:4px 4px 0 var(--abete)}
+html{scroll-padding-top:calc(32svh + 28px)}
 .pill{position:absolute;left:8px;top:8px;z-index:30;padding:4px 10px;background:var(--limone);border:2px solid var(--abete);border-radius:13px;font:400 .94rem/1.1 var(--tit);color:var(--abete);box-shadow:2px 2px 0 var(--abete);transform:rotate(-2deg)}
 .cost .tela-wrap .pill{left:5px;top:5px;padding:2px 7px;border-width:1.5px;border-radius:10px;font-size:.72rem;box-shadow:1.5px 1.5px 0 var(--abete)}
 .tela{position:relative;width:100%;aspect-ratio:100/124;border:3px solid var(--abete);border-radius:30px;overflow:hidden;background:
@@ -157,9 +157,9 @@ html{scroll-padding-top:calc(28svh + 28px)}
 .sc .ombra{display:none;position:absolute;z-index:-1;left:-3%;right:-3%;bottom:-9%;height:30%;border-radius:50%;background:radial-gradient(ellipse at 50% 45%,rgba(40,20,12,.62),rgba(40,20,12,.30) 45%,transparent 72%);filter:blur(1.5px)}
 .sc.sopra .ombra{display:block;left:-4%;right:-4%;bottom:-15%;height:34%;border-radius:0;filter:none;background:url(img/ing/ombra-sotto.webp) center/100% 100% no-repeat}
 @keyframes sale{from{opacity:0;translate:0 -30%}to{opacity:1;translate:0 0}}
-.lista-gusti{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
-.lista-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
-.ing{display:flex;align-items:center;gap:10px;text-align:left;padding:7px 10px 7px 7px;border:2px solid var(--abete);border-radius:20px;background:var(--latte);cursor:pointer;font:400 .95rem/1.15 var(--tit);color:var(--abete)}
+.lista-gusti{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;margin-bottom:18px}
+.lista-top{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;margin-bottom:18px}
+.ing{display:flex;align-items:center;gap:10px;text-align:left;padding:9px 11px 9px 9px;border:2px solid var(--abete);border-radius:20px;background:var(--latte);cursor:pointer;font:400 .95rem/1.15 var(--tit);color:var(--abete)}
 .ing{min-width:0}
 .ing span{min-width:0;overflow-wrap:anywhere}
 .ing img{width:42px;height:42px;object-fit:cover;flex:0 0 42px;border-radius:12px}
@@ -218,7 +218,7 @@ html{scroll-padding-top:calc(28svh + 28px)}
 .ing[aria-pressed=true] .ico{color:var(--abete)}
 
 /* costruttore a scene (giro 10d): foto intere con fondo crema; la tela diventa del colore del fondo delle foto */
-.tela.modo-scena{background:#F0E8DA}
+.tela.modo-scena{background:var(--panna)}
 .tela.modo-scena .suolo{display:none}
 .scena{position:absolute;pointer-events:none;aspect-ratio:900/787}
 .scena-img{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:contain;animation:scena-in .4s ease both}
@@ -229,9 +229,74 @@ html{scroll-padding-top:calc(28svh + 28px)}
 .scena-top .g-cialda{transform:translate(-50%,-90%);filter:drop-shadow(1px 2px 2px rgba(70,45,25,.3));height:auto;animation:sale .45s .1s cubic-bezier(.2,.9,.25,1.05) both}
 .scena-top .g-gran{height:auto;filter:drop-shadow(0 1px 1px rgba(40,25,15,.4))}
 .scena-top .g-sciroppo{overflow:hidden;clip-path:ellipse(47% 52% at 50% 46%)}
-.scena-top .g-sciroppo img{width:100%;height:100%;object-fit:cover;display:block}
+.scena-top .g-sciroppo svg{width:100%;height:100%;display:block;overflow:visible}
 
 .lista-gusti .ing.in-arrivo{opacity:.45;cursor:not-allowed}
 .segm button:disabled{opacity:.5;cursor:not-allowed}
 .segm button small{display:block;font-size:.62rem;font-weight:400}
 .scena-top .g-panna-ombra{transform:translate(-48%,-62%);border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(60,35,20,.40),rgba(60,35,20,.18) 55%,transparent 75%);filter:blur(2px)}
+
+/* ===== Rifinitura 13/12: gelato subito in scena, testata compatta sul telefono, movimento dolce ===== */
+.nav{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 22px),transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 22px),transparent)}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap}
+.testa{padding:9px 16px 6px;row-gap:4px}
+.eroe{padding:22px 0 34px}
+.eroe-in{gap:18px}
+.eroe-in>div:first-child{display:contents}
+.eroe-in .occhiello{order:1;margin-bottom:0}
+.eroe h1{order:2;font-size:clamp(2rem,9.4vw,3.2rem)}
+.eroe-scena{order:3;border:0;border-radius:0;box-shadow:none;background:none;aspect-ratio:auto;overflow:visible;width:min(100%,300px,calc(36svh/1.24));margin:2px auto 0}
+.eroe-scena .tela{width:100%;border-radius:30px;box-shadow:6px 6px 0 var(--abete);animation:flotta 7s ease-in-out infinite}
+.eroe-scena .bollino{right:-6px;top:-10px;max-width:70%;font-size:.82rem;padding:8px 11px;z-index:3}
+.eroe p.sotto{order:4;margin:6px 0 0}
+.eroe .cta-riga{order:5}
+.eroe .occhiello,.eroe h1,.eroe p.sotto,.eroe .cta-riga{animation:entra .7s cubic-bezier(.2,.8,.2,1) both}
+.eroe h1{animation-delay:.06s}.eroe p.sotto{animation-delay:.12s}.eroe .cta-riga{animation-delay:.18s}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes flotta{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (min-width:760px){
+  .testa{padding:12px 30px}
+  .nav{overflow:visible;mask-image:none;-webkit-mask-image:none;justify-content:center;flex-wrap:wrap}
+  .eroe{padding:54px 0 70px}
+  .eroe-in{display:grid;grid-template-columns:1.05fr .95fr;column-gap:56px;row-gap:0;align-items:center}
+  .eroe-in>div:first-child{display:block}
+  .eroe-in .occhiello,.eroe h1,.eroe p.sotto,.eroe .cta-riga{order:0}
+  .eroe-in>div:first-child h1{font-size:clamp(2.6rem,5vw,4.4rem)}
+  .eroe-scena{width:min(100%,430px);justify-self:end;margin:0}
+  .eroe-scena .bollino{right:-14px;top:-14px;font-size:.95rem;padding:10px 14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .eroe-scena .tela,.eroe .occhiello,.eroe h1,.eroe p.sotto,.eroe .cta-riga{animation:none}
+  .nastro-in{animation-duration:90s}
+}
+/* hero: la scena riempie un riquadro quasi quadrato, titolo bilanciato */
+.eroe-scena{width:min(100%,300px,34svh)}
+.eroe-scena .tela{aspect-ratio:1/1}
+.eroe-scena .scena{top:5%!important;left:-5%!important;width:110%!important}
+.eroe h1{text-wrap:balance}
+@media (min-width:760px){
+  .eroe-scena{width:min(100%,460px)}
+  .eroe-in>div:first-child h1{font-size:clamp(2.8rem,5.3vw,4.8rem);line-height:1.02}
+  .eroe p.sotto{margin:18px 0 28px;font-size:1.12rem}
+}
+.scena-img{-webkit-mask-image:linear-gradient(180deg,#000 88%,transparent 100%);mask-image:linear-gradient(180deg,#000 88%,transparent 100%)}
+
+/* punti di forza sotto i bottoni (riempie il blocco sinistro dell'eroe) */
+.eroe-punti{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px 22px;font:600 .94rem/1.2 var(--testo);color:var(--abete)}
+.eroe-punti li{display:flex;align-items:center;gap:8px}
+.eroe-punti li::before{content:"";width:9px;height:9px;border-radius:50%;background:#e8667f;flex:0 0 9px}
+/* menu a scorrimento su telefono: barra sottile visibile */
+@media (max-width:759px){
+  .nav{scrollbar-width:thin;scrollbar-color:var(--abete) transparent;padding-bottom:5px}
+  .nav::-webkit-scrollbar{height:4px}.nav::-webkit-scrollbar-thumb{background:var(--abete);border-radius:4px}
+}
+.eroe-punti{order:10}
+.ing span{overflow-wrap:break-word;word-break:normal}
+@media (max-width:420px){
+  .ing{gap:8px;padding:8px 8px 8px 8px;font-size:.88rem}
+  .ing img,.ing .ico{width:36px;height:36px;flex:0 0 36px;border-radius:10px}
+  .ing small{font-size:.72rem}
+}
+.eroe-punti{gap:6px 18px;font-size:.9rem}
+@media (max-width:759px){.eroe-scena .scena{top:11%!important;left:2%!important;width:96%!important}}

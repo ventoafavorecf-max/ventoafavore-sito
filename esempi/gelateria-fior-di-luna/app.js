@@ -8,7 +8,7 @@
   var rng = function (seme) { return function () { seme = (seme * 16807) % 2147483647; return seme / 2147483647; }; };
 
   /*SCENE-INIZIO*/
-  var SCN = {"coppetta:pistacchio":{"f":"coppetta-pistacchio.webp","c":[[449,83,395]]},"coppetta:cioccolato":{"f":"coppetta-cioccolato.webp","c":[[447,81,371]]},"coppetta:nocciola":{"f":"coppetta-nocciola.webp","c":[[444,78,347]]},"coppetta:fiordifragola":{"f":"coppetta-fiordifragola.webp","c":[[455,81,378]]},"coppetta:limone":{"f":"coppetta-limone.webp","c":[[447,74,376]]},"coppetta:fragola":{"f":"coppetta-fragola.webp","c":[[451,84,388]]},"coppetta:pistacchio+fragola":{"f":"coppetta-pistacchio-fragola.webp","c":[[317,87,262],[579,122,262]]},"coppetta:cioccolato+fragola":{"f":"coppetta-cioccolato-fragola.webp","c":[[312,87,267],[579,123,267]]},"coppetta:nocciola+fragola":{"f":"coppetta-nocciola-fragola.webp","c":[[344,83,235],[579,123,235]]},"coppetta:nocciola+limone":{"f":"coppetta-nocciola-limone.webp","c":[[341,84,258],[599,116,258]]},"coppetta:limone+fragola":{"f":"coppetta-limone-fragola.webp","c":[[306,85,273],[579,123,273]]},"coppetta:fiordifragola+fragola":{"f":"coppetta-fiordifragola-fragola.webp","c":[[323,93,256],[579,122,256]]},"coppetta:pistacchio+cioccolato":{"f":"coppetta-pistacchio-cioccolato.webp","c":[[309,88,276],[585,123,276]]},"coppetta:cioccolato+nocciola":{"f":"coppetta-cioccolato-nocciola.webp","c":[[308,88,334],[642,114,334]]},"coppetta:pistacchio+nocciola":{"f":"coppetta-pistacchio-nocciola.webp","c":[[311,87,297],[608,116,297]]},"coppetta:pistacchio+fiordifragola":{"f":"coppetta-pistacchio-fiordifragola.webp","c":[[309,88,254],[563,129,254]]},"coppetta:cioccolato+limone":{"f":"coppetta-cioccolato-limone.webp","c":[[309,92,294],[603,123,294]]},"coppetta:nocciola+fiordifragola":{"f":"coppetta-nocciola-fiordifragola.webp","c":[[304,85,260],[564,128,260]]},"coppetta:limone+fiordifragola":{"f":"coppetta-limone-fiordifragola.webp","c":[[307,85,256],[563,126,256]]},"coppetta:cioccolato+fiordifragola":{"f":"coppetta-cioccolato-fiordifragola.webp","c":[[306,86,262],[568,127,262]]},"cono:pistacchio+fragola":{"f":"cono-pistacchio-fragola.webp","c":[[365,90,172],[537,113,172]]},"cono:cioccolato+fragola":{"f":"cono-cioccolato-fragola.webp","c":[[369,89,167],[536,114,167]]},"cono:nocciola+fragola":{"f":"cono-nocciola-fragola.webp","c":[[378,86,159],[537,114,159]]},"cono:fiordifragola+fragola":{"f":"cono-fiordifragola-fragola.webp","c":[[382,93,154],[536,114,154]]},"cono:limone+fragola":{"f":"cono-limone-fragola.webp","c":[[365,88,171],[536,114,171]]}};
+  var SCN = {"coppetta:pistacchio":{"f":"coppetta-pistacchio.webp","c":[[449,82,398]]},"coppetta:cioccolato":{"f":"coppetta-cioccolato.webp","c":[[447,81,372]]},"coppetta:nocciola":{"f":"coppetta-nocciola.webp","c":[[443,77,349]]},"coppetta:fiordifragola":{"f":"coppetta-fiordifragola.webp","c":[[454,77,375]]},"coppetta:limone":{"f":"coppetta-limone.webp","c":[[447,73,376]]},"coppetta:fragola":{"f":"coppetta-fragola.webp","c":[[450,76,383]]},"coppetta:pistacchio+fragola":{"f":"coppetta-pistacchio-fragola.webp","c":[[311,86,270],[581,122,270]]},"coppetta:cioccolato+fragola":{"f":"coppetta-cioccolato-fragola.webp","c":[[310,86,265],[575,122,265]]},"coppetta:nocciola+fragola":{"f":"coppetta-nocciola-fragola.webp","c":[[343,82,235],[578,122,235]]},"coppetta:pistacchio+limone":{"f":"coppetta-pistacchio-limone.webp","c":[[311,86,286],[597,115,286]]},"coppetta:nocciola+limone":{"f":"coppetta-nocciola-limone.webp","c":[[22,0,68],[172,0,150],[379,0,207],[637,0,84],[859,0,56]]},"coppetta:limone+fragola":{"f":"coppetta-limone-fragola.webp","c":[[304,84,273],[577,122,273]]},"coppetta:fiordifragola+fragola":{"f":"coppetta-fiordifragola-fragola.webp","c":[[316,90,261],[577,122,261]]},"coppetta:pistacchio+cioccolato":{"f":"coppetta-pistacchio-cioccolato.webp","c":[[307,87,274],[581,122,274]]},"coppetta:cioccolato+nocciola":{"f":"coppetta-cioccolato-nocciola.webp","c":[[312,87,330],[642,113,330]]},"coppetta:pistacchio+nocciola":{"f":"coppetta-pistacchio-nocciola.webp","c":[[310,86,297],[607,114,297]]},"coppetta:pistacchio+fiordifragola":{"f":"coppetta-pistacchio-fiordifragola.webp","c":[[307,87,266],[573,126,266]]},"coppetta:cioccolato+limone":{"f":"coppetta-cioccolato-limone.webp","c":[[311,91,294],[605,122,294]]},"coppetta:nocciola+fiordifragola":{"f":"coppetta-nocciola-fiordifragola.webp","c":[[303,84,271],[574,125,271]]},"coppetta:limone+fiordifragola":{"f":"coppetta-limone-fiordifragola.webp","c":[[305,84,279],[584,122,279]]},"coppetta:cioccolato+fiordifragola":{"f":"coppetta-cioccolato-fiordifragola.webp","c":[[308,85,290],[598,124,290]]},"cono:pistacchio+fragola":{"f":"cono-pistacchio-fragola.webp","c":[[370,89,166],[536,113,166]]},"cono:cioccolato+fragola":{"f":"cono-cioccolato-fragola.webp","c":[[366,88,169],[535,113,169]]},"cono:nocciola+fragola":{"f":"cono-nocciola-fragola.webp","c":[[378,85,159],[537,113,159]]},"cono:fiordifragola+fragola":{"f":"cono-fiordifragola-fragola.webp","c":[[377,92,159],[536,113,159]]},"cono:limone+fragola":{"f":"cono-limone-fragola.webp","c":[[366,88,172],[538,113,172]]},"coppetta:pistacchio@panna":{"f":"coppetta-pistacchio-panna.webp","c":[[452,39,311]]},"coppetta:fiordifragola@panna":{"f":"coppetta-fiordifragola-panna.webp","c":[[450,52,224]]},"coppetta:cioccolato@panna":{"f":"coppetta-cioccolato-panna.webp","c":[[447,44,233]]},"coppetta:nocciola@panna":{"f":"coppetta-nocciola-panna.webp","c":[[444,33,268]]},"coppetta:limone@panna":{"f":"coppetta-limone-panna.webp","c":[[450,51,217]]},"coppetta:fragola@panna":{"f":"coppetta-fragola-panna.webp","c":[[311,138,160],[471,44,160],[648,143,177],[835,256,31]]},"coppetta:pistacchio+fragola@panna":{"f":"coppetta-pistacchio-fragola-panna.webp","c":[[20,0,108],[170,0,150],[320,0,150],[470,0,150],[636,0,150],[786,0,150]]},"coppetta:cioccolato+fragola@panna":{"f":"coppetta-cioccolato-fragola-panna.webp","c":[[312,86,262],[574,122,262]]},"coppetta:nocciola+fragola@panna":{"f":"coppetta-nocciola-fragola-panna.webp","c":[[20,0,150],[170,0,150],[320,0,150],[470,0,150],[638,0,150],[788,0,150]]},"coppetta:nocciola+limone@panna":{"f":"coppetta-nocciola-limone-panna.webp","c":[[28,0,62],[178,0,150],[381,0,203],[637,0,223],[860,0,54]]},"coppetta:limone+fragola@panna":{"f":"coppetta-limone-fragola-panna.webp","c":[[307,84,157],[464,61,157]]},"coppetta:fiordifragola+fragola@panna":{"f":"coppetta-fiordifragola-fragola-panna.webp","c":[[437,54,489]]},"coppetta:pistacchio+cioccolato@panna":{"f":"coppetta-pistacchio-cioccolato-panna.webp","c":[[308,87,161],[469,48,161]]},"coppetta:cioccolato+nocciola@panna":{"f":"coppetta-cioccolato-nocciola-panna.webp","c":[[313,87,160],[473,33,160],[640,113,167]]},"coppetta:pistacchio+nocciola@panna":{"f":"coppetta-pistacchio-nocciola-panna.webp","c":[[311,86,152],[463,50,152]]},"coppetta:pistacchio+fiordifragola@panna":{"f":"coppetta-pistacchio-fiordifragola-panna.webp","c":[[310,86,162],[472,52,162]]},"coppetta:cioccolato+limone@panna":{"f":"coppetta-cioccolato-limone-panna.webp","c":[[311,90,153],[464,48,153]]},"coppetta:limone+fiordifragola@panna":{"f":"coppetta-limone-fiordifragola-panna.webp","c":[[300,83,159],[459,68,159]]},"coppetta:cioccolato+fiordifragola@panna":{"f":"coppetta-cioccolato-fiordifragola-panna.webp","c":[[430,54,494]]},"cono:pistacchio+fragola@panna":{"f":"cono-pistacchio-fragola-panna.webp","c":[[444,48,326]]},"cono:cioccolato+fragola@panna":{"f":"cono-cioccolato-fragola-panna.webp","c":[[440,37,310]]},"cono:nocciola+fragola@panna":{"f":"cono-nocciola-fragola-panna.webp","c":[[443,44,323]]},"cono:fiordifragola+fragola@panna":{"f":"cono-fiordifragola-fragola-panna.webp","c":[[444,43,319]]},"cono:limone+fragola@panna":{"f":"cono-limone-fragola-panna.webp","c":[[442,40,315]]}};
   /*SCENE-FINE*/
   /* ---------- dati del costruttore: pezzi ritagliati da foto vere ---------- */
   var P = 'img/ing/';
@@ -231,17 +231,24 @@
     }
     function crea() {
       box = document.createElement('div'); box.className = 'scena';
-      box.style.cssText = 'left:0;top:' + (SCN_T / ALT * 100) + '%;width:100%';
+      box.style.cssText = 'left:-9%;top:' + (12.8 / ALT * 100) + '%;width:118%';   // scena ingrandita e ancorata in basso: il gelato riempie il riquadro
       top = document.createElement('div'); top.className = 'scena-top';
       box.appendChild(top); tela.appendChild(box);
     }
-    function guarnizioni(sc) {
+    function guarnizioni(sc, conPanna) {
       top.innerHTML = '';
       var cp = sc.c.slice().sort(function (a, b) { return a[1] - b[1]; })[0];   // la cupola piu' alta: la pallina «in cima»
       var ax = cp[0], ay = cp[1], aw = cp[2], X = function (v) { return (v / 9) + '%'; }, Y = function (v) { return (v / 7.87) + '%'; };
       var t = stato.top;
       if (t.cialda) { var c = document.createElement('img'); c.className = 'g-cialda'; c.alt = ''; c.src = P + 'cia-pis-1.webp'; c.draggable = false; c.style.cssText = 'left:' + X(ax + aw * 0.15) + ';top:' + Y(ay + aw * 0.50) + ';width:' + X(aw * 0.85); top.appendChild(c); }
-      if (t.sciroppo) { var d = document.createElement('div'); d.className = 'g-sciroppo'; d.style.cssText = 'left:' + X(ax - aw * 0.5) + ';top:' + Y(ay) + ';width:' + X(aw) + ';height:' + Y(aw * 0.62); var im = document.createElement('img'); im.alt = ''; im.src = P + 'sciroppo-1.webp'; d.appendChild(im); top.appendChild(d); }
+      if (t.sciroppo) { var d = document.createElement('div'); d.className = 'g-sciroppo'; d.style.cssText = 'left:' + X(ax - aw * 0.5) + ';top:' + Y(ay + aw * 0.1) + ';width:' + X(aw) + ';height:' + Y(aw * 0.62); d.innerHTML = '<svg viewBox="0 0 100 62" preserveAspectRatio="none" aria-hidden="true">' +
+          '<defs><linearGradient id="sir-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a2e1c"/><stop offset="1" stop-color="#2e150c"/></linearGradient></defs>' +
+          '<g fill="none" stroke-linecap="round" stroke-linejoin="round" style="filter:drop-shadow(0 1.2px 0.8px rgba(40,18,8,.35))">' +
+          '<path d="M8 20C22 6 32 36 48 22S74 8 93 24" stroke="url(#sir-g)" stroke-width="8"/>' +
+          '<path d="M12 38C27 24 40 50 57 36S80 28 91 41" stroke="url(#sir-g)" stroke-width="7"/>' +
+          '<path d="M10 19C23 5 33 35 48 21S74 7 91 23" stroke="rgba(255,235,215,.38)" stroke-width="1.8"/>' +
+          '<path d="M14 37C28 23 41 49 57 35S80 27 89 40" stroke="rgba(255,235,215,.32)" stroke-width="1.6"/></g></svg>';
+        top.appendChild(d); }
       if (t.granella) {
         var r = rng(hash(stato.sel.join() + stato.giro + 'g'));
         for (var i = 0; i < 15; i++) {
@@ -252,19 +259,25 @@
           top.appendChild(g);
         }
       }
-      if (t.panna) { var p = document.createElement('img'); p.className = 'g-panna'; p.alt = ''; p.src = P + 'panna-s.webp'; p.draggable = false; p.style.cssText = 'left:' + X(ax) + ';top:' + Y(ay + aw * 0.19) + ';width:' + X(aw * 0.80); var po = document.createElement('div'); po.className = 'g-panna-ombra'; po.style.cssText = 'left:' + X(ax) + ';top:' + Y(ay + aw * 0.19) + ';width:' + X(aw * 0.62) + ';height:' + Y(aw * 0.16); top.appendChild(po); top.appendChild(p); }
+      if (t.panna && !conPanna) { var p = document.createElement('img'); p.className = 'g-panna'; p.alt = ''; p.src = P + 'panna-s.webp'; p.draggable = false; p.style.cssText = 'left:' + X(ax) + ';top:' + Y(ay + aw * 0.19) + ';width:' + X(aw * 0.80); var po = document.createElement('div'); po.className = 'g-panna-ombra'; po.style.cssText = 'left:' + X(ax) + ';top:' + Y(ay + aw * 0.19) + ';width:' + X(aw * 0.62) + ';height:' + Y(aw * 0.16); top.appendChild(po); top.appendChild(p); }
     }
     function dispone() {
       var k = chiave(); if (!k) return;
       if (!box) crea();
-      var sc = SCN[k];
-      if (k !== chiaveAtt) {
-        var nuova = document.createElement('img'); nuova.className = 'scena-img'; nuova.alt = ''; nuova.draggable = false; nuova.src = 'img/scene/' + sc.f;
-        var vecchia = img; img = nuova; chiaveAtt = k;
-        box.insertBefore(nuova, top);
-        if (vecchia) { vecchia.style.zIndex = 0; setTimeout(function () { vecchia.remove(); }, 380); }
+      var sc = SCN[k], kk = (stato.top.panna && SCN[k + '@panna']) ? k + '@panna' : k;   // foto con la panna dentro, se c'e' per questa scelta
+      if (kk !== chiaveAtt) {
+        chiaveAtt = kk;
+        var nuova = new Image(); nuova.className = 'scena-img'; nuova.alt = ''; nuova.draggable = false;
+        // la foto nuova entra solo quando e' gia' decodificata: niente vuoti, la vecchia resta fino a quel momento
+        var mostra = function () {
+          if (chiaveAtt !== kk || !box) return;
+          var vecchia = img; img = nuova; box.insertBefore(nuova, top);
+          if (vecchia) { vecchia.style.zIndex = 0; setTimeout(function () { vecchia.remove(); }, 380); }
+        };
+        nuova.src = 'img/scene/' + SCN[kk].f;
+        if (nuova.decode) nuova.decode().then(mostra, mostra); else nuova.onload = mostra;
       }
-      guarnizioni(sc);
+      guarnizioni(sc, kk !== k);
     }
     function nascondi() { if (box) { box.remove(); box = null; img = null; top = null; chiaveAtt = null; } }
     return { possibile: function () { return !!chiave(); }, dispone: dispone, nascondi: nascondi };
@@ -360,7 +373,7 @@
       $('#b-ok').hidden = true;
       riepilogo();
     }
-    $('#b-svuota').onclick = function () { avviso.textContent = ''; C.ricomincia(); aggiorna({}); };
+    $('#b-svuota').onclick = function () { avviso.textContent = ''; C.ricomincia(); aggiorna({ cont: 'coppetta', sel: ['fiordifragola'] }); };
     $('#b-ordina').onclick = function () {
       var r = riepilogo();
       var cod = 'FL-' + (hash(r.nome) % 9000 + 1000);
@@ -368,10 +381,39 @@
       $('#b-ok').hidden = false;
       $('#b-ok').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     };
-    // partenza: cono vuoto
+    // partenza: una coppetta gia' composta (un gusto bello), mai il vuoto; con ?g=... si parte da quei gusti
     var q = /[?&]g=([a-z,]+)/.exec(location.search);
     var gq = q ? q[1].split(',').filter(function (x) { return gustoDi(x); }).slice(0, 2) : [];
-    aggiorna({ sel: gq.every(function (x) { return haScena(st.cont, x); }) ? gq : [] });
+    var avvio = gq.length && gq.every(function (x) { return haScena(st.cont, x); }) ? gq : ['fiordifragola'];
+    aggiorna({ sel: avvio });
+    // dopo il primo disegno si scaldano in silenzio tutte le foto: i cambi non hanno mai attese
+    var scalda = function () {                      // una foto alla volta: non toglie banda a quella che serve subito
+      var coda = Object.keys(SCN).map(function (k) { return SCN[k].f; });
+      (function avanti() { var f = coda.shift(); if (!f) return; var i = new Image(); i.onload = i.onerror = avanti; i.src = 'img/scene/' + f; })();
+    };
+    window.addEventListener('load', function () { setTimeout(scalda, 2500); });
+  }
+
+  /* ---------- prima schermata della home: subito un gelato in scena, poi un altro ogni pochi secondi ---------- */
+  var eroeTela = $('#eroe-tela');
+  if (eroeTela) {
+    var Eroe = Costruttore(eroeTela);
+    var serieE = [
+      { cont: 'coppetta', sel: ['fiordifragola'], top: { panna: true } },
+      { cont: 'coppetta', sel: ['pistacchio'], top: { panna: true } },
+      { cont: 'coppetta', sel: ['cioccolato'], top: { panna: true } },
+      { cont: 'coppetta', sel: ['nocciola'], top: { panna: true } },
+      { cont: 'coppetta', sel: ['pistacchio', 'limone'], top: {} },
+      { cont: 'coppetta', sel: ['limone'], top: {} }
+    ];
+    var ke = 0;
+    Eroe.imposta(serieE[0]); ke = 1;
+    setTimeout(function () {                        // le foto della rotazione, una dopo l'altra
+      var fe = serieE.map(function (e) { var k = chiaveScena(e.cont, e.sel); return k ? ((e.top && e.top.panna && SCN[k + '@panna']) ? SCN[k + '@panna'].f : SCN[k].f) : null; }).filter(Boolean);
+      (function avanti() { var f = fe.shift(); if (!f) return; var i = new Image(); i.onload = i.onerror = avanti; i.src = 'img/scene/' + f; })();
+    }, 300);
+    var riduci = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!riduci) setInterval(function () { Eroe.imposta(serieE[ke % serieE.length]); ke++; }, 4200);
   }
 
   /* ---------- piccola vetrina animata nella home ---------- */
@@ -387,7 +429,8 @@
     ];
     var k = 0;
     var gira = function () { M.ricomincia(); setTimeout(function () { M.imposta(serie[k % serie.length]); k++; }, 350); };
-    gira(); setInterval(gira, 5200);
+    M.imposta(serie[0]); k = 1;           // subito un gelato in vista, senza il vuoto iniziale
+    setInterval(gira, 5200);
     var nome = $('#mini-nome');
   }
 
@@ -464,4 +507,14 @@
     });
     $('#r-nuova').onclick = function () { $('#ricevuta').hidden = true; pre.hidden = false; };
   }
+})();
+
+/* menu a scorrimento su telefono: un piccolo accenno all'apertura, cosi' si capisce che scorre */
+(function () {
+  var nav = document.querySelector('.nav');
+  if (!nav || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  window.addEventListener('load', function () {
+    if (nav.scrollWidth <= nav.clientWidth + 4) return;
+    setTimeout(function () { nav.scrollTo({ left: 56, behavior: 'smooth' }); setTimeout(function () { nav.scrollTo({ left: 0, behavior: 'smooth' }); }, 700); }, 900);
+  });
 })();

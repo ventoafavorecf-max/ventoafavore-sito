@@ -1540,3 +1540,18 @@ html:has(.g-zoom[open]) { overflow: hidden; }
 .vista-cornice.intero iframe { flex: 1; height: auto; min-height: 0; width: 100%; }
 .vista-cornice.intero.tel iframe { max-width: 404px; border-radius: 18px; }
 @media (max-width: 700px) { .vista-barra { justify-content: stretch; } .vista-intero { width: 100%; } }
+
+
+/* home: i quattro siti d'esempio */
+.siti-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 34px); }
+.sito-4 { display: block; text-decoration: none; color: inherit; }
+.sito-4 img { display: block; width: 100%; height: auto; aspect-ratio: 1000 / 625; object-fit: cover; border: 1px solid var(--rule); border-radius: 6px; box-shadow: 0 30px 60px -44px rgba(var(--ombra), .55); transition: transform .45s var(--curva), box-shadow .45s var(--curva); }
+.sito-4:hover img, .sito-4:focus-visible img { transform: translateY(-6px); box-shadow: 0 50px 80px -46px rgba(var(--ombra), .65); }
+.sito-4 .s4-tipo { display: block; margin-top: 18px; font: 600 13px var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.sito-4 h3 { margin: 6px 0 6px; }
+.sito-4 p { color: var(--ink-2); font-size: 17px; margin: 0 0 12px; }
+.sito-4 .apri { font: 600 16px var(--sans); color: var(--accent); display: inline-flex; gap: 8px; }
+.sito-4 .apri span { transition: transform .45s var(--curva); }
+.sito-4:hover .apri span { transform: translateX(5px); }
+@media (max-width: 1040px) { .siti-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 26px; } }
+@media (max-width: 560px) { .siti-4 { grid-template-columns: 1fr; gap: 36px; } }

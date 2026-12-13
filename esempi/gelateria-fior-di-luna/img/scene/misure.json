@@ -6,8 +6,8 @@
   "cupole": [
    [
     449,
-    83,
-    395
+    82,
+    398
    ]
   ]
  },
@@ -19,7 +19,7 @@
    [
     447,
     81,
-    371
+    372
    ]
   ]
  },
@@ -29,9 +29,9 @@
   "h": 787,
   "cupole": [
    [
-    444,
-    78,
-    347
+    443,
+    77,
+    349
    ]
   ]
  },
@@ -41,9 +41,9 @@
   "h": 787,
   "cupole": [
    [
-    455,
-    81,
-    378
+    454,
+    77,
+    375
    ]
   ]
  },
@@ -54,7 +54,7 @@
   "cupole": [
    [
     447,
-    74,
+    73,
     376
    ]
   ]
@@ -65,9 +65,9 @@
   "h": 787,
   "cupole": [
    [
-    451,
-    84,
-    388
+    450,
+    76,
+    383
    ]
   ]
  },
@@ -77,14 +77,14 @@
   "h": 787,
   "cupole": [
    [
-    317,
-    87,
-    262
+    311,
+    86,
+    270
    ],
    [
-    579,
+    581,
     122,
-    262
+    270
    ]
   ]
  },
@@ -94,14 +94,14 @@
   "h": 787,
   "cupole": [
    [
-    312,
-    87,
-    267
+    310,
+    86,
+    265
    ],
    [
-    579,
-    123,
-    267
+    575,
+    122,
+    265
    ]
   ]
  },
@@ -111,14 +111,31 @@
   "h": 787,
   "cupole": [
    [
-    344,
-    83,
+    343,
+    82,
     235
    ],
    [
-    579,
-    123,
+    578,
+    122,
     235
+   ]
+  ]
+ },
+ "coppetta:pistacchio+limone": {
+  "file": "coppetta-pistacchio-limone.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    311,
+    86,
+    286
+   ],
+   [
+    597,
+    115,
+    286
    ]
   ]
  },
@@ -128,14 +145,29 @@
   "h": 787,
   "cupole": [
    [
-    341,
-    84,
-    258
+    22,
+    0,
+    68
    ],
    [
-    599,
-    116,
-    258
+    172,
+    0,
+    150
+   ],
+   [
+    379,
+    0,
+    207
+   ],
+   [
+    637,
+    0,
+    84
+   ],
+   [
+    859,
+    0,
+    56
    ]
   ]
  },
@@ -145,13 +177,13 @@
   "h": 787,
   "cupole": [
    [
-    306,
-    85,
+    304,
+    84,
     273
    ],
    [
-    579,
-    123,
+    577,
+    122,
     273
    ]
   ]
@@ -162,14 +194,14 @@
   "h": 787,
   "cupole": [
    [
-    323,
-    93,
-    256
+    316,
+    90,
+    261
    ],
    [
-    579,
+    577,
     122,
-    256
+    261
    ]
   ]
  },
@@ -179,14 +211,14 @@
   "h": 787,
   "cupole": [
    [
-    309,
-    88,
-    276
+    307,
+    87,
+    274
    ],
    [
-    585,
-    123,
-    276
+    581,
+    122,
+    274
    ]
   ]
  },
@@ -196,14 +228,14 @@
   "h": 787,
   "cupole": [
    [
-    308,
-    88,
-    334
+    312,
+    87,
+    330
    ],
    [
     642,
-    114,
-    334
+    113,
+    330
    ]
   ]
  },
@@ -213,13 +245,13 @@
   "h": 787,
   "cupole": [
    [
-    311,
-    87,
+    310,
+    86,
     297
    ],
    [
-    608,
-    116,
+    607,
+    114,
     297
    ]
   ]
@@ -230,14 +262,14 @@
   "h": 787,
   "cupole": [
    [
-    309,
-    88,
-    254
+    307,
+    87,
+    266
    ],
    [
-    563,
-    129,
-    254
+    573,
+    126,
+    266
    ]
   ]
  },
@@ -247,13 +279,13 @@
   "h": 787,
   "cupole": [
    [
-    309,
-    92,
+    311,
+    91,
     294
    ],
    [
-    603,
-    123,
+    605,
+    122,
     294
    ]
   ]
@@ -264,14 +296,14 @@
   "h": 787,
   "cupole": [
    [
-    304,
-    85,
-    260
+    303,
+    84,
+    271
    ],
    [
-    564,
-    128,
-    260
+    574,
+    125,
+    271
    ]
   ]
  },
@@ -281,14 +313,14 @@
   "h": 787,
   "cupole": [
    [
-    307,
-    85,
-    256
+    305,
+    84,
+    279
    ],
    [
-    563,
-    126,
-    256
+    584,
+    122,
+    279
    ]
   ]
  },
@@ -298,14 +330,14 @@
   "h": 787,
   "cupole": [
    [
-    306,
-    86,
-    262
+    308,
+    85,
+    290
    ],
    [
-    568,
-    127,
-    262
+    598,
+    124,
+    290
    ]
   ]
  },
@@ -315,14 +347,14 @@
   "h": 787,
   "cupole": [
    [
-    365,
-    90,
-    172
+    370,
+    89,
+    166
    ],
    [
-    537,
+    536,
     113,
-    172
+    166
    ]
   ]
  },
@@ -332,14 +364,14 @@
   "h": 787,
   "cupole": [
    [
-    369,
-    89,
-    167
+    366,
+    88,
+    169
    ],
    [
-    536,
-    114,
-    167
+    535,
+    113,
+    169
    ]
   ]
  },
@@ -350,12 +382,12 @@
   "cupole": [
    [
     378,
-    86,
+    85,
     159
    ],
    [
     537,
-    114,
+    113,
     159
    ]
   ]
@@ -366,14 +398,14 @@
   "h": 787,
   "cupole": [
    [
-    382,
-    93,
-    154
+    377,
+    92,
+    159
    ],
    [
     536,
-    114,
-    154
+    113,
+    159
    ]
   ]
  },
@@ -383,14 +415,432 @@
   "h": 787,
   "cupole": [
    [
-    365,
+    366,
     88,
-    171
+    172
    ],
    [
-    536,
-    114,
-    171
+    538,
+    113,
+    172
+   ]
+  ]
+ },
+ "coppetta:pistacchio@panna": {
+  "file": "coppetta-pistacchio-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    452,
+    39,
+    311
+   ]
+  ]
+ },
+ "coppetta:fiordifragola@panna": {
+  "file": "coppetta-fiordifragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    450,
+    52,
+    224
+   ]
+  ]
+ },
+ "coppetta:cioccolato@panna": {
+  "file": "coppetta-cioccolato-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    447,
+    44,
+    233
+   ]
+  ]
+ },
+ "coppetta:nocciola@panna": {
+  "file": "coppetta-nocciola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    444,
+    33,
+    268
+   ]
+  ]
+ },
+ "coppetta:limone@panna": {
+  "file": "coppetta-limone-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    450,
+    51,
+    217
+   ]
+  ]
+ },
+ "coppetta:fragola@panna": {
+  "file": "coppetta-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    311,
+    138,
+    160
+   ],
+   [
+    471,
+    44,
+    160
+   ],
+   [
+    648,
+    143,
+    177
+   ],
+   [
+    835,
+    256,
+    31
+   ]
+  ]
+ },
+ "coppetta:pistacchio+fragola@panna": {
+  "file": "coppetta-pistacchio-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    20,
+    0,
+    108
+   ],
+   [
+    170,
+    0,
+    150
+   ],
+   [
+    320,
+    0,
+    150
+   ],
+   [
+    470,
+    0,
+    150
+   ],
+   [
+    636,
+    0,
+    150
+   ],
+   [
+    786,
+    0,
+    150
+   ]
+  ]
+ },
+ "coppetta:cioccolato+fragola@panna": {
+  "file": "coppetta-cioccolato-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    312,
+    86,
+    262
+   ],
+   [
+    574,
+    122,
+    262
+   ]
+  ]
+ },
+ "coppetta:nocciola+fragola@panna": {
+  "file": "coppetta-nocciola-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    20,
+    0,
+    150
+   ],
+   [
+    170,
+    0,
+    150
+   ],
+   [
+    320,
+    0,
+    150
+   ],
+   [
+    470,
+    0,
+    150
+   ],
+   [
+    638,
+    0,
+    150
+   ],
+   [
+    788,
+    0,
+    150
+   ]
+  ]
+ },
+ "coppetta:nocciola+limone@panna": {
+  "file": "coppetta-nocciola-limone-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    28,
+    0,
+    62
+   ],
+   [
+    178,
+    0,
+    150
+   ],
+   [
+    381,
+    0,
+    203
+   ],
+   [
+    637,
+    0,
+    223
+   ],
+   [
+    860,
+    0,
+    54
+   ]
+  ]
+ },
+ "coppetta:limone+fragola@panna": {
+  "file": "coppetta-limone-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    307,
+    84,
+    157
+   ],
+   [
+    464,
+    61,
+    157
+   ]
+  ]
+ },
+ "coppetta:fiordifragola+fragola@panna": {
+  "file": "coppetta-fiordifragola-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    437,
+    54,
+    489
+   ]
+  ]
+ },
+ "coppetta:pistacchio+cioccolato@panna": {
+  "file": "coppetta-pistacchio-cioccolato-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    308,
+    87,
+    161
+   ],
+   [
+    469,
+    48,
+    161
+   ]
+  ]
+ },
+ "coppetta:cioccolato+nocciola@panna": {
+  "file": "coppetta-cioccolato-nocciola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    313,
+    87,
+    160
+   ],
+   [
+    473,
+    33,
+    160
+   ],
+   [
+    640,
+    113,
+    167
+   ]
+  ]
+ },
+ "coppetta:pistacchio+nocciola@panna": {
+  "file": "coppetta-pistacchio-nocciola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    311,
+    86,
+    152
+   ],
+   [
+    463,
+    50,
+    152
+   ]
+  ]
+ },
+ "coppetta:pistacchio+fiordifragola@panna": {
+  "file": "coppetta-pistacchio-fiordifragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    310,
+    86,
+    162
+   ],
+   [
+    472,
+    52,
+    162
+   ]
+  ]
+ },
+ "coppetta:cioccolato+limone@panna": {
+  "file": "coppetta-cioccolato-limone-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    311,
+    90,
+    153
+   ],
+   [
+    464,
+    48,
+    153
+   ]
+  ]
+ },
+ "coppetta:limone+fiordifragola@panna": {
+  "file": "coppetta-limone-fiordifragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    300,
+    83,
+    159
+   ],
+   [
+    459,
+    68,
+    159
+   ]
+  ]
+ },
+ "coppetta:cioccolato+fiordifragola@panna": {
+  "file": "coppetta-cioccolato-fiordifragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    430,
+    54,
+    494
+   ]
+  ]
+ },
+ "cono:pistacchio+fragola@panna": {
+  "file": "cono-pistacchio-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    444,
+    48,
+    326
+   ]
+  ]
+ },
+ "cono:cioccolato+fragola@panna": {
+  "file": "cono-cioccolato-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    440,
+    37,
+    310
+   ]
+  ]
+ },
+ "cono:nocciola+fragola@panna": {
+  "file": "cono-nocciola-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    443,
+    44,
+    323
+   ]
+  ]
+ },
+ "cono:fiordifragola+fragola@panna": {
+  "file": "cono-fiordifragola-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    444,
+    43,
+    319
+   ]
+  ]
+ },
+ "cono:limone+fragola@panna": {
+  "file": "cono-limone-fragola-panna.webp",
+  "w": 900,
+  "h": 787,
+  "cupole": [
+   [
+    442,
+    40,
+    315
    ]
   ]
  }
